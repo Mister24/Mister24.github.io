@@ -1,6 +1,206 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-30",
   "items": [
+    {
+      "title": "Eve's Revenge: What If AI Breaks RSA?",
+      "url": "https://news.ycombinator.com/item?id=50694072",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-11-30",
+      "summary": "Eve's Revenge: What If AI Breaks RSA?",
+      "points": 9
+    },
+    {
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "原生货运物理AI",
+      "points": 0
+    },
+    {
+      "title": "MCP Server 从 0 到 1：134 行代码，把 GitHub API 接成 Agent 的工具",
+      "url": "https://juejin.cn/post/7713272719232630820",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "MCP Server 从 0 到 1：134 行代码，把 GitHub API 接成 Agent 的工具 Agent 不是不会查资料，是它没有入口。 你让它看一个开源仓库，它只能让你复制 README",
+      "points": 0
+    },
+    {
+      "title": "从 RAG 工具到文档处理平台，聊聊 LlamaIndex 为什么成了 AI 应用的标配底座",
+      "url": "https://juejin.cn/post/7713410350498250752",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "做 AI 产品创业这几年，几乎每个团队的技术栈里，都绕不开 LlamaIndex 。 最早接触它的时候，它还只是个快速搭 RAG 原型的工具库，几行代码就能跑通一个文档问答 demo，是很多团队做 A",
+      "points": 0
+    },
+    {
+      "title": "🔥🔥都 2026 年底了，你还没搞懂 Harness 到底是什么？",
+      "url": "https://juejin.cn/post/7713421043817349154",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "如果你还把 AI Agent 理解成 “大模型 + 一段提示词”，那你很可能已经站在落后边缘。 因为今天真正决定 AI 能不能干活的，不是模型会不会聊天，而是你有没有掌握一套新的工程方法：Harnes",
+      "points": 0
+    },
+    {
+      "title": "干货分享｜带你手把手搭建专属 AI 自习室，根据你教案精准问答",
+      "url": "https://juejin.cn/post/7713572230266044443",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "我最近做了个高数复习网页，叫“小雨自习室”。把讲义传上去，选一份资料，就能问里面的例题。回答里附了出处，点一下，旁边的PDF会翻到对应页。 先看资料补齐后的效果： 我问的是“《定积分》例1怎么做”。右",
+      "points": 0
+    },
+    {
+      "title": "怎么给客户讲清本体、知识图谱和大模型的关系",
+      "url": "https://juejin.cn/post/7713411599427993641",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "给客户介绍 AI 解决方案时，我们很容易从技术概念开始，先解释本体如何进行语义建模，再介绍知识图谱怎样组织实体关系，最后说明多模态大模型能够处理哪些形式的信息。概念都讲完了，客户却仍然不知道这套系统能",
+      "points": 0
+    },
+    {
+      "title": "移动开发周报 ：一句话出 App、低端机跑 Gemini、手机写代码",
+      "url": "https://juejin.cn/post/7713572230265700379",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "前言 这周 Android AI 圈刷屏最🔥的 5 条新闻，我都给你挑出来啦！ 排名 事件 影响圈层 🥇 头条 Google AI Studio 一句话生成全栈 Android App 所有 Andr",
+      "points": 0
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://news.ycombinator.com/item?id=50686688",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-11-29",
+      "summary": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "points": 601
+    },
+    {
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://news.ycombinator.com/item?id=50693649",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-11-29",
+      "summary": "https://www.scientificamerican.com/article/amateur-astronome...",
+      "points": 114
+    },
+    {
+      "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-11-29",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-11-29",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-11-29",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "url": "https://www.qbitai.com/2026/11/513767.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-11-29",
+      "summary": "辍学并加入AI实验室",
+      "points": 0
+    },
+    {
+      "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力",
+      "url": "https://www.qbitai.com/2026/11/513753.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-11-29",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-11-29",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-11-29",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-11-29",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "十年：谷歌更新 SRE 著作，拥抱 AI 时代",
+      "url": "https://www.infoq.cn/article/vD2gdB9ER7QgjD0W5wds?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-11-28",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-11-28",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better …",
+      "points": 0
+    },
     {
       "title": "Claude sabotaging ML research tasks?",
       "url": "https://news.ycombinator.com/item?id=50664325",
@@ -62,6 +262,16 @@
       "points": 0
     },
     {
+      "title": "datasette-mcp 0.4",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-11-27",
+      "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , data…",
+      "points": 0
+    },
+    {
       "title": "瞄准“走偏”与“健忘”两道难题：蚂蚁灵波发布两大模型，补齐机器人空间导航能力",
       "url": "https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN?utm_source=rss&utm_medium=article",
       "source": "infoq",
@@ -99,16 +309,6 @@
       "kind": "cn",
       "date": "2026-11-27",
       "summary": "",
-      "points": 0
-    },
-    {
-      "title": "datasette-mcp 0.4",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "source": "simon",
-      "source_name": "Simon Willison",
-      "kind": "community",
-      "date": "2026-11-27",
-      "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , data…",
       "points": 0
     },
     {
