@@ -1,6 +1,46 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "items": [
+    {
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://news.ycombinator.com/item?id=50699217",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-11-30",
+      "summary": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "points": 469
+    },
+    {
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://news.ycombinator.com/item?id=50705136",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-11-30",
+      "summary": "CrowdGPT – A Collaboratively Trained AI",
+      "points": 266
+    },
+    {
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://news.ycombinator.com/item?id=50702171",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-11-30",
+      "summary": "A Visual Guide to Agent Harnesses",
+      "points": 148
+    },
+    {
+      "title": "TrenTorch: Learn machine learning by building it",
+      "url": "https://news.ycombinator.com/item?id=50696035",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-11-30",
+      "summary": "TrenTorch: Learn machine learning by building it",
+      "points": 24
+    },
     {
       "title": "Eve's Revenge: What If AI Breaks RSA?",
       "url": "https://news.ycombinator.com/item?id=50694072",
@@ -10,6 +50,246 @@
       "date": "2026-11-30",
       "summary": "Eve's Revenge: What If AI Breaks RSA?",
       "points": 9
+    },
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-11-30",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital worl…",
+      "points": 0
+    },
+    {
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-11-30",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI …",
+      "points": 0
+    },
+    {
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-11-30",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve…",
+      "points": 0
+    },
+    {
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-11-30",
+      "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tunin…",
+      "points": 0
+    },
+    {
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-11-30",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software …",
+      "points": 0
+    },
+    {
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-11-30",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Map…",
+      "points": 0
+    },
+    {
+      "title": "封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了",
+      "url": "https://www.infoq.cn/article/vVGey0MX14ae87Yev4Pk?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-11-30",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "年烧百万美元后的多 Agent 大撤退：为什么这位前谷歌架构师年初鼓吹“裁员 50%”，年底却亲手拆掉了 AI 工厂？",
+      "url": "https://www.infoq.cn/article/mlLu4wpVJpdb2YYXL84r?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-11-30",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "让 AI Agent 学会数据可视化：15 条设计规则与实战经验 ｜ 技术实践",
+      "url": "https://www.infoq.cn/article/Xaz0JDCXJEyAdoCu2ahF?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-11-30",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Agent如何跨Session持续工作？实测JiuwenAgentOS Hyper-Agent",
+      "url": "https://www.infoq.cn/article/RAa7xcRsVBzcQhxEMIVi?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-11-30",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-11-30",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "从微服务到智能体：分布式系统的下一次演进",
+      "url": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-11-30",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
+      "url": "https://www.qbitai.com/2026/11/513962.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "11月28日，WISE2026商业之王大会在北京亦庄收官。",
+      "points": 0
+    },
+    {
+      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+      "url": "https://www.qbitai.com/2026/11/513919.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+      "url": "https://www.qbitai.com/2026/11/513915.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
+      "points": 0
+    },
+    {
+      "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
+      "url": "https://www.qbitai.com/2026/11/513878.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
+      "points": 0
+    },
+    {
+      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+      "url": "https://www.qbitai.com/2026/11/513872.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "加速布局国产化推理服务新赛道",
+      "points": 0
+    },
+    {
+      "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+      "url": "https://www.qbitai.com/2026/11/513865.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "无须传统仿真器或真机，练好后直接部署",
+      "points": 0
+    },
+    {
+      "title": "我的代码我做主 -- 肘子的 Swift 周报 #164",
+      "url": "https://juejin.cn/post/7713860481324843058",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "如何让 AI Agent 写出有你风格的代码？本期还带来 ActorRPC、Swift 误编译排查、Core ML 内存优化、Kido 及 SAGA 等实用分享。",
+      "points": 0
+    },
+    {
+      "title": "GitHub 热榜上手｜T3 Code：手机远程操控 7 款 AI 编程 Agent",
+      "url": "https://juejin.cn/post/7713843443391594506",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "一周 +17100 星：装个控制层，用手机或浏览器远程接管本机跑着的 Claude Code、Codex、Cursor 等 7 款 AI 编程 Agent，附安装与认证步骤。",
+      "points": 0
+    },
+    {
+      "title": "三星盯上散热老玩家Modine：AI算力链最后一块拼图要进自家口袋",
+      "url": "https://juejin.cn/post/7713843443391545354",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "三星电子被曝正与数据中心散热企业Modine洽谈收购。Modine在液冷与精密温控上深耕上百年，若交易落地，三星将把AI算力链上最吃紧的散热环节纳入自家体系。",
+      "points": 0
+    },
+    {
+      "title": "做AI-Agent总查不准还运维崩溃2026向量数据库避坑指南",
+      "url": "https://juejin.cn/post/7713952547739975723",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "90% 的企业级知识库与 AI Agent，其实压根不需要单独买一套或搭一套独立的向量数据库，一般企业应用推荐对 pgvector",
+      "points": 0
+    },
+    {
+      "title": "逛商店还是让 Agent 帮你挑？两个 DSH 插件市场的真实差别",
+      "url": "https://juejin.cn/post/7713781224360591396",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "想在界面里舒舒服服地逛，选 dsh-market；想让 Agent 帮你挑、顺手把 MCP 也管起来，选 dsh-market-pro。",
+      "points": 0
+    },
+    {
+      "title": "一句话，DSH 就把架构图画好了，还能接着手改",
+      "url": "https://juejin.cn/post/7713781224360575012",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-11-30",
+      "summary": "人和 AI 轮流改同一张图，这在写方案、做技术分享时特别好用。帮 DSH 画图的是一个叫 Next AI Draw.io 的 MCP 服务器。下面说说它怎么装、怎么问最好使。",
+      "points": 0
     },
     {
       "title": "3年20倍，自动驾驶卡车开始收「复利」",
@@ -182,16 +462,6 @@
       "points": 0
     },
     {
-      "title": "十年：谷歌更新 SRE 著作，拥抱 AI 时代",
-      "url": "https://www.infoq.cn/article/vD2gdB9ER7QgjD0W5wds?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-11-28",
-      "summary": "",
-      "points": 0
-    },
-    {
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "source": "simon",
@@ -199,6 +469,16 @@
       "kind": "community",
       "date": "2026-11-28",
       "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better …",
+      "points": 0
+    },
+    {
+      "title": "十年：谷歌更新 SRE 著作，拥抱 AI 时代",
+      "url": "https://www.infoq.cn/article/vD2gdB9ER7QgjD0W5wds?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-11-28",
+      "summary": "",
       "points": 0
     },
     {
@@ -242,6 +522,16 @@
       "points": 14
     },
     {
+      "title": "datasette-mcp 0.4",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-11-27",
+      "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , data…",
+      "points": 0
+    },
+    {
       "title": "股价破发、用户抱怨、创始人套现，Anthropic CEO 深夜回应：我从没想过让 AI 统治人类",
       "url": "https://www.infoq.cn/article/FDR8k5bNu9eWklHh9NmI?utm_source=rss&utm_medium=article",
       "source": "infoq",
@@ -259,16 +549,6 @@
       "kind": "cn",
       "date": "2026-11-27",
       "summary": "",
-      "points": 0
-    },
-    {
-      "title": "datasette-mcp 0.4",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "source": "simon",
-      "source_name": "Simon Willison",
-      "kind": "community",
-      "date": "2026-11-27",
-      "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , data…",
       "points": 0
     },
     {
@@ -912,26 +1192,6 @@
       "points": 0
     },
     {
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-11-24",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-11-24",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GP…",
-      "points": 0
-    },
-    {
       "title": "ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed",
       "url": "https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed/",
       "source": "pytorch",
@@ -982,6 +1242,26 @@
       "points": 0
     },
     {
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-11-24",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-11-24",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GP…",
+      "points": 0
+    },
+    {
       "title": "datasette-agent 0.7a1",
       "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
       "source": "simon",
@@ -1012,16 +1292,6 @@
       "points": 64
     },
     {
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-11-23",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems w…",
-      "points": 0
-    },
-    {
       "title": "A more tailored Google Search that’s uniquely yours",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
       "source": "google",
@@ -1029,6 +1299,16 @@
       "kind": "official",
       "date": "2026-11-23",
       "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to…",
+      "points": 0
+    },
+    {
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "url": "https://openai.com/index/introducing-shirudo",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-11-23",
+      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems w…",
       "points": 0
     },
     {

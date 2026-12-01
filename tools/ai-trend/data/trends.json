@@ -1,7 +1,49 @@
 {
-  "date": "2026-11-30",
-  "headline": "Eve's Revenge: What  ｜ 3年20倍，自动驾驶卡车开始收「复利」 ｜ MCP Server 从 0 到 1：1 ｜ 从 RAG 工具到文档处理平台，聊聊 L ｜ 🔥🔥都 2026 年底了，你还没搞懂 H",
+  "date": "2026-12-01",
+  "headline": "I built an LLM where ｜ CrowdGPT – A Collabo ｜ A Visual Guide to Ag ｜ TrenTorch: Learn mac ｜ Eve's Revenge: What ",
   "items": [
+    {
+      "track": "模型",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "event": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50699217",
+      "source_name": "Hacker News",
+      "tags": [
+        "Gemini"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "event": "CrowdGPT – A Collaboratively Trained AI",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50705136",
+      "source_name": "Hacker News",
+      "tags": [
+        "GPT"
+      ]
+    },
+    {
+      "track": "AI Coding",
+      "title": "A Visual Guide to Agent Harnesses",
+      "event": "A Visual Guide to Agent Harnesses",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50702171",
+      "source_name": "Hacker News",
+      "tags": [
+        "Agent"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "TrenTorch: Learn machine learning by building it",
+      "event": "TrenTorch: Learn machine learning by building it",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50696035",
+      "source_name": "Hacker News",
+      "tags": []
+    },
     {
       "track": "模型",
       "title": "Eve's Revenge: What If AI Breaks RSA?",
@@ -10,53 +52,6 @@
       "source": "https://news.ycombinator.com/item?id=50694072",
       "source_name": "Hacker News",
       "tags": []
-    },
-    {
-      "track": "模型",
-      "title": "3年20倍，自动驾驶卡车开始收「复利」",
-      "event": "原生货运物理AI",
-      "why": "该动态来自今日 AI 资讯聚合（量子位），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.qbitai.com/2026/11/513789.html",
-      "source_name": "量子位",
-      "tags": []
-    },
-    {
-      "track": "AI Coding",
-      "title": "MCP Server 从 0 到 1：134 行代码，把 GitHub API 接成 Agent 的工具",
-      "event": "MCP Server 从 0 到 1：134 行代码，把 GitHub API 接成 Agent 的工具 Agent 不是不会查资料，是它没有入口。 你让它看一个开源仓库，它只能让你复制 README",
-      "why": "该动态来自今日 AI 资讯聚合（掘金），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://juejin.cn/post/7713272719232630820",
-      "source_name": "掘金",
-      "tags": [
-        "Agent",
-        "开源",
-        "代码",
-        "MCP"
-      ]
-    },
-    {
-      "track": "AI Coding",
-      "title": "从 RAG 工具到文档处理平台，聊聊 LlamaIndex 为什么成了 AI 应用的标配底座",
-      "event": "做 AI 产品创业这几年，几乎每个团队的技术栈里，都绕不开 LlamaIndex 。 最早接触它的时候，它还只是个快速搭 RAG 原型的工具库，几行代码就能跑通一个文档问答 demo，是很多团队做 A",
-      "why": "该动态来自今日 AI 资讯聚合（掘金），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://juejin.cn/post/7713410350498250752",
-      "source_name": "掘金",
-      "tags": [
-        "RAG",
-        "代码"
-      ]
-    },
-    {
-      "track": "Agent",
-      "title": "🔥🔥都 2026 年底了，你还没搞懂 Harness 到底是什么？",
-      "event": "如果你还把 AI Agent 理解成 “大模型 + 一段提示词”，那你很可能已经站在落后边缘。 因为今天真正决定 AI 能不能干活的，不是模型会不会聊天，而是你有没有掌握一套新的工程方法：Harnes",
-      "why": "该动态来自今日 AI 资讯聚合（掘金），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://juejin.cn/post/7713421043817349154",
-      "source_name": "掘金",
-      "tags": [
-        "大模型",
-        "Agent"
-      ]
     }
   ],
   "insights": []

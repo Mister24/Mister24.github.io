@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-01",
+  "headline": "I built an LLM where ｜ CrowdGPT – A Collabo ｜ A Visual Guide to Ag ｜ TrenTorch: Learn mac ｜ Eve's Revenge: What ",
+  "items": [
+    {
+      "track": "模型",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "event": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50699217",
+      "source_name": "Hacker News",
+      "tags": [
+        "Gemini"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "event": "CrowdGPT – A Collaboratively Trained AI",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50705136",
+      "source_name": "Hacker News",
+      "tags": [
+        "GPT"
+      ]
+    },
+    {
+      "track": "AI Coding",
+      "title": "A Visual Guide to Agent Harnesses",
+      "event": "A Visual Guide to Agent Harnesses",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50702171",
+      "source_name": "Hacker News",
+      "tags": [
+        "Agent"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "TrenTorch: Learn machine learning by building it",
+      "event": "TrenTorch: Learn machine learning by building it",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50696035",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Eve's Revenge: What If AI Breaks RSA?",
+      "event": "Eve's Revenge: What If AI Breaks RSA?",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50694072",
+      "source_name": "Hacker News",
+      "tags": []
+    }
+  ],
+  "insights": []
+}
