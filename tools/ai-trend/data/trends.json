@@ -1,56 +1,56 @@
 {
-  "date": "2026-12-01",
-  "headline": "I built an LLM where ｜ CrowdGPT – A Collabo ｜ A Visual Guide to Ag ｜ TrenTorch: Learn mac ｜ Eve's Revenge: What ",
+  "date": "2026-12-02",
+  "headline": "微软 Ignite 2026 回顾：Co ｜ Claude 5-minute prom ｜ OpenAI and AWS expan ｜ TorchTLX ｜ TLX.ops: Bridging Ke",
   "items": [
     {
-      "track": "模型",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "event": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50699217",
-      "source_name": "Hacker News",
-      "tags": [
-        "Gemini"
-      ]
-    },
-    {
-      "track": "模型",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "event": "CrowdGPT – A Collaboratively Trained AI",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50705136",
-      "source_name": "Hacker News",
-      "tags": [
-        "GPT"
-      ]
-    },
-    {
       "track": "AI Coding",
-      "title": "A Visual Guide to Agent Harnesses",
-      "event": "A Visual Guide to Agent Harnesses",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50702171",
-      "source_name": "Hacker News",
+      "title": "微软 Ignite 2026 回顾：Copilot 成为工作操作系统，智能体治理走向生产环境",
+      "event": "微软 Ignite 2026 回顾：Copilot 成为工作操作系统，智能体治理走向生产环境",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/pCC6pesrYxWGuG0xVO1N?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
       "tags": [
-        "Agent"
+        "智能体",
+        "Copilot"
       ]
     },
     {
       "track": "模型",
-      "title": "TrenTorch: Learn machine learning by building it",
-      "event": "TrenTorch: Learn machine learning by building it",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "event": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50696035",
+      "source": "https://news.ycombinator.com/item?id=50717029",
       "source_name": "Hacker News",
+      "tags": [
+        "GPT",
+        "Claude"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "event": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into…",
+      "why": "该动态来自今日 AI 资讯聚合（OpenAI），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source_name": "OpenAI",
       "tags": []
     },
     {
       "track": "模型",
-      "title": "Eve's Revenge: What If AI Breaks RSA?",
-      "event": "Eve's Revenge: What If AI Breaks RSA?",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50694072",
-      "source_name": "Hacker News",
+      "title": "TorchTLX",
+      "event": "TL;DR TorchTLX brings architecture-specific TLX kernels and richer fusion capabilities into TorchInductor acro…",
+      "why": "该动态来自今日 AI 资讯聚合（PyTorch），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://pytorch.org/blog/torchtlx/",
+      "source_name": "PyTorch",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "TLX.ops: Bridging Kernel Research and Real-World Performance",
+      "event": "High-performance GPU kernels are rarely one-size-fits-all. Their optimization strategies are impacted by GPU a…",
+      "why": "该动态来自今日 AI 资讯聚合（PyTorch），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/",
+      "source_name": "PyTorch",
       "tags": []
     }
   ],

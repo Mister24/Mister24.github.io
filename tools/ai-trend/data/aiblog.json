@@ -1,6 +1,226 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
+    {
+      "title": "微软 Ignite 2026 回顾：Copilot 成为工作操作系统，智能体治理走向生产环境",
+      "url": "https://www.infoq.cn/article/pCC6pesrYxWGuG0xVO1N?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-02",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://news.ycombinator.com/item?id=50717029",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-01",
+      "summary": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "points": 317
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-01",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into…",
+      "points": 0
+    },
+    {
+      "title": "TorchTLX",
+      "url": "https://pytorch.org/blog/torchtlx/",
+      "source": "pytorch",
+      "source_name": "PyTorch",
+      "kind": "official",
+      "date": "2026-12-01",
+      "summary": "TL;DR TorchTLX brings architecture-specific TLX kernels and richer fusion capabilities into TorchInductor acro…",
+      "points": 0
+    },
+    {
+      "title": "TLX.ops: Bridging Kernel Research and Real-World Performance",
+      "url": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/",
+      "source": "pytorch",
+      "source_name": "PyTorch",
+      "kind": "official",
+      "date": "2026-12-01",
+      "summary": "High-performance GPU kernels are rarely one-size-fits-all. Their optimization strategies are impacted by GPU a…",
+      "points": 0
+    },
+    {
+      "title": "AI 产品上线后，第一批用户从哪里来？",
+      "url": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-01",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？",
+      "url": "https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-01",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "对话微软杨一帆：从执行任务到发现问题，自进化智能体还缺“科研品味”",
+      "url": "https://www.infoq.cn/article/v7090quJBfSSgYkqXKNU?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-01",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "AI4S 再进一步：中国中化事业部发布化工新材料大模型V1.0！首批上线四类科研智能体",
+      "url": "https://www.infoq.cn/article/a47C2qYLOfirbUfwthuW?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-01",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "用 AI 审合同，准确率达 91%，但Uber 却没有让 AI 取代律师",
+      "url": "https://www.infoq.cn/article/jPEVgYp84FdlYz3kpuTX?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-01",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "url": "https://www.qbitai.com/2026/12/514312.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-01",
+      "summary": "“造车不是主要瓶颈了”",
+      "points": 0
+    },
+    {
+      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+      "url": "https://www.qbitai.com/2026/12/514272.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-01",
+      "summary": "技术红利正在向建模之外的制作链条扩散。",
+      "points": 0
+    },
+    {
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "url": "https://www.qbitai.com/2026/12/514239.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-01",
+      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+      "points": 0
+    },
+    {
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "url": "https://www.qbitai.com/2026/12/514193.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-01",
+      "summary": "用更少的Token，兑现更强的智能。",
+      "points": 0
+    },
+    {
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-01",
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "points": 0
+    },
+    {
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-01",
+      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "points": 0
+    },
+    {
+      "title": "GitHub 热榜上手｜Astryx：一周 +1.3 万 star 的 Agent 设计系统",
+      "url": "https://juejin.cn/post/7714365311848841235",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-01",
+      "summary": "GitHub 热榜上手｜Astryx：一周 +1.3 万 star 的 Agent 设计系统 📌 本文整理自官方文档与社区公开资料，未做真机实测。",
+      "points": 0
+    },
+    {
+      "title": "灰度进行到一半，撞见 Gemini 4 的思考摘要器漏了馅",
+      "url": "https://juejin.cn/post/7714231126563045414",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-01",
+      "summary": "Charles Bine 在试用 Gemini 4 Neon 时，问了一句音响站 Sweetwater 会不会随单送糖，思考摘要里却出现了数据库延迟和端口绑定失败。他翻了本地 12899 条思考记录，",
+      "points": 0
+    },
+    {
+      "title": "OpenAI 给 ChatGPT 装了个钱包：智能体替你下单，交易入口又变了一次",
+      "url": "https://juejin.cn/post/7714365311848726547",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-01",
+      "summary": "OpenAI 给 ChatGPT 装了个钱包：智能体替你下单，交易入口又变了一次 一条消息的重量 OpenAI 在 ChatGPT 里加了一个叫 ChatGPT Wallet 的支付功能，核心卖点是「让智能体帮你购物」。",
+      "points": 0
+    },
+    {
+      "title": "一个超级AI工作台，调动一支 AI 团队：未来办公正在改变",
+      "url": "https://juejin.cn/post/7714171201527595023",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-01",
+      "summary": "未来打开电脑，我们希望最先看到的，不再是密密麻麻的软件图标，而是一个既听得懂业务、又能真正动手干活的超级 AI 工作台。 你可以把它想象成一位全能的“AI 办公大管家”。和你聊天的是一个极简的对话框，",
+      "points": 0
+    },
+    {
+      "title": "Agent 回答了，怎么证明它真的交付了？",
+      "url": "https://juejin.cn/post/7714196230298222655",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-01",
+      "summary": "用 Open ETF Agent 的离线练习核对报告和来源，故意改坏一份回执，再从同一轮运行分辨交付失败、观测缺失和回答错误。",
+      "points": 0
+    },
+    {
+      "title": "AI 提效的真相：省下你的时间，填满你的硬盘",
+      "url": "https://juejin.cn/post/7714226668316295218",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-01",
+      "summary": "你电脑上装了多少 Agent，磁盘够用吗？C 盘是不是又快满了？ 装十几个 Agent 之后，产出能顶一支小团队。同一台机器的磁盘，也开始顶十几个人的用量。这不是巧合：AI 放大能力的方式，是给每个任",
+      "points": 0
+    },
     {
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
       "url": "https://news.ycombinator.com/item?id=50699217",
@@ -1182,16 +1402,6 @@
       "points": 0
     },
     {
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-11-24",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and…",
-      "points": 0
-    },
-    {
       "title": "ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed",
       "url": "https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed/",
       "source": "pytorch",
@@ -1239,6 +1449,16 @@
       "kind": "community",
       "date": "2026-11-24",
       "summary": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historic…",
+      "points": 0
+    },
+    {
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-11-24",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and…",
       "points": 0
     },
     {
