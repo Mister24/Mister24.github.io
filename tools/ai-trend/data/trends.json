@@ -1,50 +1,54 @@
 {
-  "date": "2026-12-03",
-  "headline": "Post Quantum WireGua ｜ GameMaker adopts God ｜ AI adoption is an or ｜ Truss: A programming ｜ The Rights Monster L",
+  "date": "2026-12-04",
+  "headline": "Redmond WA Police se ｜ Transferring Human T ｜ Unmodified 748B Deep ｜ Honeypots that hack  ｜ How we measure align",
   "items": [
     {
       "track": "模型",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "event": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "event": "Redmond WA Police secretly implemented AI mass surveillance",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50736464",
+      "source": "https://news.ycombinator.com/item?id=50752383",
       "source_name": "Hacker News",
       "tags": []
     },
     {
       "track": "模型",
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "event": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "title": "Transferring Human Thoughts into Qwen",
+      "event": "Transferring Human Thoughts into Qwen",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50729675",
+      "source": "https://news.ycombinator.com/item?id=50745210",
       "source_name": "Hacker News",
-      "tags": []
+      "tags": [
+        "Qwen"
+      ]
     },
     {
       "track": "模型",
-      "title": "AI adoption is an org design problem",
-      "event": "AI adoption is an org design problem",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "event": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50733215",
+      "source": "https://news.ycombinator.com/item?id=50751970",
       "source_name": "Hacker News",
-      "tags": []
+      "tags": [
+        "DeepSeek"
+      ]
     },
     {
       "track": "Agent",
-      "title": "Truss: A programming language optimized for agent-written software",
-      "event": "Truss: A programming language optimized for agent-written software",
+      "title": "Honeypots that hack the hacking agent back",
+      "event": "Honeypots that hack the hacking agent back",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50733838",
+      "source": "https://news.ycombinator.com/item?id=50752625",
       "source_name": "Hacker News",
       "tags": []
     },
     {
       "track": "模型",
-      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
-      "event": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50736019",
-      "source_name": "Hacker News",
+      "title": "How we measure alignment",
+      "event": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing…",
+      "why": "该动态来自今日 AI 资讯聚合（OpenAI），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://openai.com/index/how-we-measure-alignment",
+      "source_name": "OpenAI",
       "tags": []
     }
   ],

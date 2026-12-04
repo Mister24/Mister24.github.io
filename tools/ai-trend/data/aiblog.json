@@ -1,55 +1,285 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "url": "https://news.ycombinator.com/item?id=50736464",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://news.ycombinator.com/item?id=50752383",
       "source": "hn",
       "source_name": "Hacker News",
       "kind": "community",
-      "date": "2026-12-02",
-      "summary": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "points": 339
+      "date": "2026-12-03",
+      "summary": "Redmond WA Police secretly implemented AI mass surveillance",
+      "points": 209
     },
     {
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "url": "https://news.ycombinator.com/item?id=50729675",
+      "title": "Transferring Human Thoughts into Qwen",
+      "url": "https://news.ycombinator.com/item?id=50745210",
       "source": "hn",
       "source_name": "Hacker News",
       "kind": "community",
-      "date": "2026-12-02",
-      "summary": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "points": 194
+      "date": "2026-12-03",
+      "summary": "Transferring Human Thoughts into Qwen",
+      "points": 201
     },
     {
-      "title": "AI adoption is an org design problem",
-      "url": "https://news.ycombinator.com/item?id=50733215",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://news.ycombinator.com/item?id=50751970",
       "source": "hn",
       "source_name": "Hacker News",
       "kind": "community",
-      "date": "2026-12-02",
-      "summary": "AI adoption is an org design problem",
-      "points": 112
+      "date": "2026-12-03",
+      "summary": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "points": 142
     },
     {
-      "title": "Truss: A programming language optimized for agent-written software",
-      "url": "https://news.ycombinator.com/item?id=50733838",
+      "title": "Honeypots that hack the hacking agent back",
+      "url": "https://news.ycombinator.com/item?id=50752625",
       "source": "hn",
       "source_name": "Hacker News",
       "kind": "community",
-      "date": "2026-12-02",
-      "summary": "Truss: A programming language optimized for agent-written software",
-      "points": 93
+      "date": "2026-12-03",
+      "summary": "Honeypots that hack the hacking agent back",
+      "points": 20
     },
     {
-      "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
-      "url": "https://news.ycombinator.com/item?id=50736019",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "kind": "community",
-      "date": "2026-12-02",
-      "summary": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
-      "points": 30
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-03",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing…",
+      "points": 0
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-03",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and…",
+      "points": 0
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-03",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping le…",
+      "points": 0
+    },
+    {
+      "title": "From Models to Moments: What Developers Built During ExecuTorch Hackathon",
+      "url": "https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/",
+      "source": "pytorch",
+      "source_name": "PyTorch",
+      "kind": "official",
+      "date": "2026-12-03",
+      "summary": "TL;DR What happens when you put open source AI, powerful edge hardware, and a room full of highly motivated de…",
+      "points": 0
+    },
+    {
+      "title": "PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026",
+      "url": "https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026/",
+      "source": "pytorch",
+      "source_name": "PyTorch",
+      "kind": "official",
+      "date": "2026-12-03",
+      "summary": "TL;DR At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, PyTorch Foundation projects showed up …",
+      "points": 0
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-03",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "points": 0
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-03",
+      "summary": "Here are Google’s latest AI updates from November 2026",
+      "points": 0
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-03",
+      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts…",
+      "points": 0
+    },
+    {
+      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "url": "https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-03",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "企业 AI 的下一场硬仗，在数据层",
+      "url": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-03",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
+      "url": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-03",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "框架的灵活性：利用受控工具编排构建 MCP 服务器",
+      "url": "https://www.infoq.cn/article/YBiVbbKDeakkZug3Fyts?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-03",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "【技术开放麦】不止听见文字，更读懂情绪，国内 SOTA 语音模型 Spark-Audio 1.0 实测",
+      "url": "https://www.infoq.cn/article/O1WMB5Rbsd11TK8ldIOo?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-03",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "url": "https://www.infoq.cn/article/yHz3ss5dLFha1uGTHLq8?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-03",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "url": "https://www.qbitai.com/2026/12/514545.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-03",
+      "summary": "AI数据行业的游戏规则变了",
+      "points": 0
+    },
+    {
+      "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+      "url": "https://www.qbitai.com/2026/12/514540.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-03",
+      "summary": "魏牌迈向全动力布局",
+      "points": 0
+    },
+    {
+      "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
+      "url": "https://www.qbitai.com/2026/12/514531.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-03",
+      "summary": "跻身300B量级第一梯队",
+      "points": 0
+    },
+    {
+      "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
+      "url": "https://www.qbitai.com/2026/12/514527.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-03",
+      "summary": "异构智能计算联合实验室在浙江杭州正式揭牌",
+      "points": 0
+    },
+    {
+      "title": "文档不一致，会伤害 AI 编码智能体吗？",
+      "url": "https://juejin.cn/post/7715052510688329737",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-03",
+      "summary": "编码智能体同样会读产品文档；Waldek Mastykarz 在 Dev Proxy 真实文档矛盾上约 140 次智能体运行表明，模型常先跟错页，再在 404 或 CI 里付出代价，token 可多耗 38%。",
+      "points": 0
+    },
+    {
+      "title": "AI 让代码写得更快了，那瓶颈去了哪里",
+      "url": "https://juejin.cn/post/7715045059544973363",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-03",
+      "summary": "编码提速不会自动变成交付提速，省下的时间会挪到需求和验证那一头。DORA 与 Anthropic 的一手材料把这条链讲透了，瓶颈怎么移、验证税怎么收、力气该往哪挪，一次说清。",
+      "points": 0
+    },
+    {
+      "title": "没有称手工具了怎么办？搓一个！AI 时代顺手造了个单文件 Mermaid ER 查看器",
+      "url": "https://juejin.cn/post/7715046618051543050",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-03",
+      "summary": "事情的起因其实特别简单。 最近在写项目方案的时候，让 AI 顺手帮忙梳理了一版数据库表结构，输出成了一段 Mermaid 的 erDiagram 代码。文本写得挺清楚，但真想看一眼全局关系、导张高清图",
+      "points": 0
+    },
+    {
+      "title": "补全如水，代理如刀：AI 编程的两本账与两种未来",
+      "url": "https://juejin.cn/post/7715052510687805449",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-03",
+      "summary": "补全如水，代理如刀：AI 编程的两本账与两种未来 引言：平权的体感，为什么在消失 2023 年，AI 编程给世界的承诺是一句极简的话：一个人，一台电脑，每月二十美元，就能拥有过去一支团队的能力。「技术",
+      "points": 0
+    },
+    {
+      "title": "向量库选型别踩坑：10个候选、6个暗坑，一次说清",
+      "url": "https://juejin.cn/post/7714940648911339563",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-03",
+      "summary": "90% 的业务场景，其实压根不需要专用向量数据库。 百万级向量、已有 Postgres、要跟业务数据同事务——这种需求上 Milvus，等于为了拧一颗螺丝买了台数控机床。2026 年增长最快的一条路，",
+      "points": 0
+    },
+    {
+      "title": "WorkBuddy 使用指南：确实需要时再配 MCP",
+      "url": "https://juejin.cn/post/7715052510687559689",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-03",
+      "summary": "网上到处是「一行配置接入 XX 的 MCP」，看着诱人。但 MCP 本质是让外部工具服务器能操作你的模型上下文——配错一个，轻则不能用，重则泄露凭证或引入不可信工具。 这篇给一套可复用的配置流程：什么",
+      "points": 0
     },
     {
       "title": "The demand for frontier intelligence",
@@ -59,6 +289,16 @@
       "kind": "official",
       "date": "2026-12-02",
       "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varie…",
+      "points": 0
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-02",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how h…",
       "points": 0
     },
     {
@@ -72,16 +312,6 @@
       "points": 0
     },
     {
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-12-02",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, wor…",
-      "points": 0
-    },
-    {
       "title": "TorchCodec 1.0: The Media Layer of PyTorch",
       "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/",
       "source": "pytorch",
@@ -92,193 +322,23 @@
       "points": 0
     },
     {
-      "title": "Quick BI 数据分析智能体的可靠工程实践",
-      "url": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-02",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "云计算的客户，正在从人变成 Agent",
-      "url": "https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-02",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "Motubrain 2.0 全家桶开源：模型、真机数据外，生数科技连训练经验都公开了",
-      "url": "https://www.infoq.cn/article/4vFAyqkyFFlgTZossQqF?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-02",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "AI 凶猛，还有必要做媒体吗?｜极客邦开放日",
-      "url": "https://www.infoq.cn/video/kvEOTD0eJQUIIgpsYs0h?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-02",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
-      "url": "https://www.infoq.cn/article/7mg1N4TmoEDyseG4w738?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-02",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
-      "url": "https://www.infoq.cn/article/SA6Z38zWz6WxFIzmdoO5?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-02",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "url": "https://www.qbitai.com/2026/12/514522.html",
       "source": "qbitai",
       "source_name": "量子位",
       "kind": "wechat",
       "date": "2026-12-02",
-      "summary": "万亿参数，2200 Token/s",
+      "summary": "人类不在，AI先替老马小播（ber）一会儿～",
       "points": 0
     },
     {
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "url": "https://www.qbitai.com/2026/12/514400.html",
+      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+      "url": "https://www.qbitai.com/2026/12/514512.html",
       "source": "qbitai",
       "source_name": "量子位",
       "kind": "wechat",
       "date": "2026-12-02",
-      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-      "points": 0
-    },
-    {
-      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-      "url": "https://www.qbitai.com/2026/12/514391.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-02",
-      "summary": "12月9日，锁定MEET2027智能未来大会",
-      "points": 0
-    },
-    {
-      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
-      "url": "https://www.qbitai.com/2026/12/514369.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-02",
-      "summary": "李斌：蔚来在国内还有翻倍空间",
-      "points": 0
-    },
-    {
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-      "url": "https://www.qbitai.com/2026/12/514331.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-02",
-      "summary": "明年要把72颗Rubin送进太空",
-      "points": 0
-    },
-    {
-      "title": "Laravel Go 高性能全栈框架发布",
-      "url": "https://juejin.cn/post/7714567094885253135",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-02",
-      "summary": "Laravel Go 高性能全栈框架发布 Laravel Go 进入测试阶段，将 Laravel 的路由、校验、模型、队列、工作流、邮件和 Inertia 支持带到了 Go 原生的 net/http",
-      "points": 0
-    },
-    {
-      "title": "2027 年最火的 AI 项目出炉，No.1 易主！",
-      "url": "https://juejin.cn/post/7714586518954033192",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-02",
-      "summary": "2027 年最火的 AI 项目出炉，No.1 易主！ 1. 前言 每年年初，开源圈最期待的一份榜单就是「GitHub 年度星标增长榜」——它不看总 star 存量，而是看这一年里新增了多少 star，",
-      "points": 0
-    },
-    {
-      "title": "返璞归真，我开始更新博客了",
-      "url": "https://juejin.cn/post/7714596044803670067",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-02",
-      "summary": "AI 输出的东西要么太多太用力，要么太完美了，他感受不到作者在写一篇文章的时候那种心流，和有些话自己写到自己心坎时的雀跃",
-      "points": 0
-    },
-    {
-      "title": "别急着上框架：300 行写一个生产可用的 Agent 循环",
-      "url": "https://juejin.cn/post/7714609501160128562",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-02",
-      "summary": "把 Agent 拆到只剩五件事：状态怎么存、工具怎么调、上下文怎么省、失败怎么恢复、结果怎么验证。附 300 行可直接跑的循环实现。",
-      "points": 0
-    },
-    {
-      "title": "Claude Code 团队是如何做代码审查的",
-      "url": "https://juejin.cn/post/7714593032323645466",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-02",
-      "summary": "我们之前说过，Claude Code 自身约 90% 的代码都是 Claude 写的。那么在这个产出量下，代码怎么审？还有人读代码吗？出了问题谁来兜住？ 这篇文章讲的是 Claude Code 团队的",
-      "points": 0
-    },
-    {
-      "title": "Agent 上下文原理：为什么“记住”比“推理”更难",
-      "url": "https://juejin.cn/post/7714536746366337064",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-02",
-      "summary": "有一道题我在面试材料里反复看到，问法几乎一字不差： 标准答案是\"最后那一条\"。答得又快又稳，然后面试就结束了。 因为这句话里藏着一个没人往下问的洞：你凭什么知道哪条是最后一条？ 如果两条记忆都带时间戳",
-      "points": 0
-    },
-    {
-      "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
-      "url": "https://news.ycombinator.com/item?id=50727977",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "kind": "community",
-      "date": "2026-12-02",
-      "summary": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
-      "points": 0
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-12-01",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into…",
+      "summary": "一次性看懂中国人工智能的全貌",
       "points": 0
     },
     {
@@ -319,36 +379,6 @@
       "kind": "official",
       "date": "2026-12-01",
       "summary": "High-performance GPU kernels are rarely one-size-fits-all. Their optimization strategies are impacted by GPU a…",
-      "points": 0
-    },
-    {
-      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-      "url": "https://www.qbitai.com/2026/12/514312.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-01",
-      "summary": "“造车不是主要瓶颈了”",
-      "points": 0
-    },
-    {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-11-30",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital worl…",
-      "points": 0
-    },
-    {
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-11-30",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI …",
       "points": 0
     },
     {
@@ -432,16 +462,6 @@
       "points": 0
     },
     {
-      "title": "vLLM Singapore Meetup: Faster Prefill, Agent-Written Kernels and the Road to Vera Rubin",
-      "url": "https://pytorch.org/blog/vllm-singapore-meetup-faster-prefill-agent-written-kernels-and-the-road-to-vera-rubin/",
-      "source": "pytorch",
-      "source_name": "PyTorch",
-      "kind": "official",
-      "date": "2026-11-25",
-      "summary": "TL;DR At the Singapore vLLM meetup, engineers from Inferact, NVIDIA, and Alibaba Cloud showcased how the commu…",
-      "points": 0
-    },
-    {
       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "source": "deepmind",
@@ -449,16 +469,6 @@
       "kind": "official",
       "date": "2026-11-24",
       "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "points": 0
-    },
-    {
-      "title": "ExecuTorch-TensorRT: PyTorch Robot Policies at NVIDIA TensorRT Speed",
-      "url": "https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed/",
-      "source": "pytorch",
-      "source_name": "PyTorch",
-      "kind": "official",
-      "date": "2026-11-24",
-      "summary": "TL;DR With Torch-TensorRT 2.15 and ExecuTorch 1.6 you can compile a PyTorch model with TensorRT, save it as an…",
       "points": 0
     },
     {
@@ -512,16 +522,6 @@
       "points": 0
     },
     {
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "source": "google",
-      "source_name": "Google Blog",
-      "kind": "official",
-      "date": "2026-11-23",
-      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to…",
-      "points": 0
-    },
-    {
       "title": "Meta ads is now available in AWS Quick",
       "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
       "source": "aws",
@@ -562,26 +562,6 @@
       "points": 0
     },
     {
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "source": "google",
-      "source_name": "Google Blog",
-      "kind": "official",
-      "date": "2026-11-19",
-      "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in t…",
-      "points": 0
-    },
-    {
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "source": "google",
-      "source_name": "Google Blog",
-      "kind": "official",
-      "date": "2026-11-19",
-      "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgmen…",
-      "points": 0
-    },
-    {
       "title": "Introducing Gemini 4 Neon",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
       "source": "deepmind",
@@ -599,6 +579,16 @@
       "kind": "official",
       "date": "2026-11-18",
       "summary": "",
+      "points": 0
+    },
+    {
+      "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+      "url": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+      "source": "meituan",
+      "source_name": "美团技术团队",
+      "kind": "cn",
+      "date": "",
+      "summary": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Age…",
       "points": 0
     },
     {
@@ -649,16 +639,6 @@
       "kind": "cn",
       "date": "",
       "summary": "本文结合美团基础技术部在 AI 评审、问题排查和自动化开发中的真实实践，分享 AI 能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。比「多写代码」更重要的，是让代码和结论经得起验证。",
-      "points": 0
-    },
-    {
-      "title": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
-      "url": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
-      "source": "meituan",
-      "source_name": "美团技术团队",
-      "kind": "cn",
-      "date": "",
-      "summary": "本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。",
       "points": 0
     }
   ]
