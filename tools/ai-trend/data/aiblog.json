@@ -1,6 +1,286 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "items": [
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://news.ycombinator.com/item?id=50762585",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-04",
+      "summary": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "points": 715
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://news.ycombinator.com/item?id=50757517",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-04",
+      "summary": "Intellectual Debt After Generative AI",
+      "points": 456
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://news.ycombinator.com/item?id=50764475",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-04",
+      "summary": "Claude still falls for old jailbreak exploits",
+      "points": 270
+    },
+    {
+      "title": "C64 3D first person game written in assembly by an LLM",
+      "url": "https://news.ycombinator.com/item?id=50765708",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-04",
+      "summary": "C64 3D first person game written in assembly by an LLM",
+      "points": 91
+    },
+    {
+      "title": "Who is accountable for the acts of AI systems?",
+      "url": "https://news.ycombinator.com/item?id=50765531",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-04",
+      "summary": "Who is accountable for the acts of AI systems?",
+      "points": 37
+    },
+    {
+      "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+      "url": "https://news.ycombinator.com/item?id=50766754",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-04",
+      "summary": "Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow in",
+      "points": 19
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-04",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user …",
+      "points": 0
+    },
+    {
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-04",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for me…",
+      "points": 0
+    },
+    {
+      "title": "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects",
+      "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/",
+      "source": "pytorch",
+      "source_name": "PyTorch",
+      "kind": "official",
+      "date": "2026-12-04",
+      "summary": "TL;DR Open source artificial intelligence advances most reliably when developers, researchers, and systems arc…",
+      "points": 0
+    },
+    {
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-04",
+      "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours …",
+      "points": 0
+    },
+    {
+      "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+      "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-04",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
+      "url": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-04",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+      "url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-04",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
+      "url": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-04",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+      "url": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-04",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
+      "url": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-04",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "url": "https://www.qbitai.com/2026/12/515018.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-04",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "url": "https://www.qbitai.com/2026/12/514978.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-04",
+      "summary": "全组共用一个AI同事，超丝滑！",
+      "points": 0
+    },
+    {
+      "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+      "url": "https://www.qbitai.com/2026/12/514970.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-04",
+      "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+      "points": 0
+    },
+    {
+      "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+      "url": "https://www.qbitai.com/2026/12/514935.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-04",
+      "summary": "2026企业家博鳌论坛系列活动在海南博鳌举行",
+      "points": 0
+    },
+    {
+      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+      "url": "https://www.qbitai.com/2026/12/514932.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-04",
+      "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
+      "points": 0
+    },
+    {
+      "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "url": "https://www.qbitai.com/2026/12/514926.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-04",
+      "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+      "points": 0
+    },
+    {
+      "title": "Kibana Enhance：一键检查并调整现有仪表板的样式",
+      "url": "https://juejin.cn/post/7715326207739150346",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-04",
+      "summary": "作者：来自 Elastic Teresa Alvarez Soler, Robert Jaszczurek AI Agent 会读取每个面板的查询，弄清仪表板实际衡量的内容，再据此改写面板标题，并添加",
+      "points": 0
+    },
+    {
+      "title": "Gemini 杀疯了，反重力给我用爽了！分享 8 个 Antigravity 使用技巧",
+      "url": "https://juejin.cn/post/7715326207738265610",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-04",
+      "summary": "从审后台需求到验收手机页面，分享我实际用过的 8 个 Antigravity 技巧，包括与 Codex 分工、用 /btw 追问、用 /browser 验收，以及在手机上接着聊。",
+      "points": 0
+    },
+    {
+      "title": "上下文工程实战：把大模型 Agent 从「能跑」做到「上线不掉链子」",
+      "url": "https://juejin.cn/post/7715334115398533146",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-04",
+      "summary": "不聊模型能力，只聊被低估的工程活：上下文的预算分配、裁剪压缩与可观测性。附可直接抄进项目的纯 Python 实现。",
+      "points": 0
+    },
+    {
+      "title": "上下文工程实战：把 LLM Agent 从「能跑」做到「可靠」",
+      "url": "https://juejin.cn/post/7715334115398516762",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-04",
+      "summary": "Agent 忽好忽坏多半不是模型问题，而是上下文供给问题。本文把上下文分成指令、事实、证据、对话四层，给出预算分配、结构化压缩、三层记忆、输出契约与每轮账单的完整可运行代码。",
+      "points": 0
+    },
+    {
+      "title": "上下文工程实战：为大模型 Agent 设计一套不掉链子的上下文系统",
+      "url": "https://juejin.cn/post/7715284568967233586",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-04",
+      "summary": "同一个模型，Demo 阶段惊艳，上线两周后开始胡说八道。复盘下来十次有八次不是模型变笨了，而是喂给它的上下文烂了。本文把上下文当成一个有预算、有优先级、有观测的系统来设计：预算表怎么分、四类上下文怎么处理、60 行可直接…",
+      "points": 0
+    },
+    {
+      "title": "我让 4 位 AI 面试官打分，同一个我差了 40 分",
+      "url": "https://juejin.cn/post/7715269542658736162",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-04",
+      "summary": "同一个候选人、同一份答案、一字不改，4 种设定的 AI 面试官打出 42 到 82 分。追问重合率只有 17.6%，你准备的答案只覆盖某一种面试。附可复用的四设定自测 prompt。",
+      "points": 0
+    },
     {
       "title": "Redmond WA Police secretly implemented AI mass surveillance",
       "url": "https://news.ycombinator.com/item?id=50752383",
@@ -292,6 +572,16 @@
       "points": 0
     },
     {
+      "title": "TorchCodec 1.0: The Media Layer of PyTorch",
+      "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/",
+      "source": "pytorch",
+      "source_name": "PyTorch",
+      "kind": "official",
+      "date": "2026-12-02",
+      "summary": "TorchCodec 1.0 is here! TorchCodec started out as a video decoding library with a simple goal: efficiently tur…",
+      "points": 0
+    },
+    {
       "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
       "url": "https://openai.com/business/customer-stories/leave-a-nest",
       "source": "openai",
@@ -309,16 +599,6 @@
       "kind": "official",
       "date": "2026-12-02",
       "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to …",
-      "points": 0
-    },
-    {
-      "title": "TorchCodec 1.0: The Media Layer of PyTorch",
-      "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/",
-      "source": "pytorch",
-      "source_name": "PyTorch",
-      "kind": "official",
-      "date": "2026-12-02",
-      "summary": "TorchCodec 1.0 is here! TorchCodec started out as a video decoding library with a simple goal: efficiently tur…",
       "points": 0
     },
     {
@@ -342,26 +622,6 @@
       "points": 0
     },
     {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "kind": "official",
-      "date": "2026-12-01",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "kind": "official",
-      "date": "2026-12-01",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "points": 0
-    },
-    {
       "title": "TorchTLX",
       "url": "https://pytorch.org/blog/torchtlx/",
       "source": "pytorch",
@@ -379,6 +639,26 @@
       "kind": "official",
       "date": "2026-12-01",
       "summary": "High-performance GPU kernels are rarely one-size-fits-all. Their optimization strategies are impacted by GPU a…",
+      "points": 0
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "kind": "official",
+      "date": "2026-12-01",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "kind": "official",
+      "date": "2026-12-01",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
       "points": 0
     },
     {
@@ -432,16 +712,6 @@
       "points": 0
     },
     {
-      "title": "Explore the PyTorch Day China 2026 Schedule",
-      "url": "https://pytorch.org/blog/explore-the-pytorch-day-china-2026-schedule/",
-      "source": "pytorch",
-      "source_name": "PyTorch",
-      "kind": "official",
-      "date": "2026-11-26",
-      "summary": "The next wave of AI innovation is happening now. Join the developers, researchers, engineers, and industry lea…",
-      "points": 0
-    },
-    {
       "title": "Quoting Jack Despain Zhou",
       "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
       "source": "simon",
@@ -462,13 +732,13 @@
       "points": 0
     },
     {
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
+      "title": "Explore the PyTorch Day China 2026 Schedule",
+      "url": "https://pytorch.org/blog/explore-the-pytorch-day-china-2026-schedule/",
+      "source": "pytorch",
+      "source_name": "PyTorch",
       "kind": "official",
-      "date": "2026-11-24",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "date": "2026-11-26",
+      "summary": "The next wave of AI innovation is happening now. Join the developers, researchers, engineers, and industry lea…",
       "points": 0
     },
     {
@@ -509,6 +779,16 @@
       "kind": "community",
       "date": "2026-11-24",
       "summary": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historic…",
+      "points": 0
+    },
+    {
+      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "kind": "official",
+      "date": "2026-11-24",
+      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
       "points": 0
     },
     {
