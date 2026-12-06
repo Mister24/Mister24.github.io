@@ -1,6 +1,236 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "items": [
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://news.ycombinator.com/item?id=50774578",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-05",
+      "summary": "Mistral Vibe: The coding agent for chonky codebases",
+      "points": 303
+    },
+    {
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://news.ycombinator.com/item?id=50777949",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-05",
+      "summary": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "points": 127
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://news.ycombinator.com/item?id=50773105",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-05",
+      "summary": "OpenAI mcpfs: MCP Filesystem Tools",
+      "points": 109
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://news.ycombinator.com/item?id=50773867",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-05",
+      "summary": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "points": 102
+    },
+    {
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://news.ycombinator.com/item?id=50773386",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-05",
+      "summary": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "points": 82
+    },
+    {
+      "title": "All-Attention Transformer",
+      "url": "https://news.ycombinator.com/item?id=50777717",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-05",
+      "summary": "All-Attention Transformer",
+      "points": 24
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-05",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s …",
+      "points": 0
+    },
+    {
+      "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-05",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-05",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-05",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-12-05",
+      "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction t…",
+      "points": 0
+    },
+    {
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-05",
+      "summary": "循环放进编码器，真的更有用吗？",
+      "points": 0
+    },
+    {
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-05",
+      "summary": "Anthropic公开历代Claude训练底牌",
+      "points": 0
+    },
+    {
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "url": "https://www.qbitai.com/2026/12/515519.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-05",
+      "summary": "1999年，Agent就得有记忆了",
+      "points": 0
+    },
+    {
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "url": "https://www.qbitai.com/2026/12/515507.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-05",
+      "summary": "两条技术路线，寻找四维空间的反例",
+      "points": 0
+    },
+    {
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "url": "https://www.qbitai.com/2026/12/515458.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-05",
+      "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+      "points": 0
+    },
+    {
+      "title": "最新研究：失眠怕不是缺维D了",
+      "url": "https://www.qbitai.com/2026/12/515422.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-05",
+      "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+      "points": 0
+    },
+    {
+      "title": "用蜜标遏制 AI 智能体",
+      "url": "https://juejin.cn/post/7715390924106448896",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-05",
+      "summary": "AI 模型越来越聪明，也越来越深地嵌进关键业务。要把它们留在既定任务的边界里，既更难，也更要紧。和软件安全里的一贯做法一样，应对行为失控的 AI，最稳妥的办法是把多层防护和退路叠在一起。有一项简单、也",
+      "points": 0
+    },
+    {
+      "title": "WorkBuddy 医学科研全流程实战指南：从临床数据清洗、选题检索到审稿投稿的 AI Agent 工作流",
+      "url": "https://juejin.cn/post/7715492239975383075",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-05",
+      "summary": "用腾讯 WorkBuddy 跑通医学临床科研全流程：打通微信、ima 与 Zotero，涵盖数据脱敏清洗、分级选题、PubMed 检索、综述与 Meta 分析、六维审稿及一键换刊排版。",
+      "points": 0
+    },
+    {
+      "title": "WorkBuddy 零基础实战指南：搭建你的本地 AI 智能体工作台",
+      "url": "https://juejin.cn/post/7715492239975350307",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-05",
+      "summary": "零基础搭建腾讯 WorkBuddy 本地 AI 智能体工作台：涵盖核心原理、安装配置、三大工作模式、微信远程控制、高质量提示词公式及 Office/视频/联网三大 Skill 实战。",
+      "points": 0
+    },
+    {
+      "title": "WorkBuddy 固然很香，但豆姐她免费呀",
+      "url": "https://juejin.cn/post/7715678521902186505",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-05",
+      "summary": "我本来只想看看豆包工作的积分消耗速度。测了一晚上，一分没花——顺手摸到了一个免费使用 DeepSeek 的秘诀。 WorkBuddy 我用了大半年，确实香——排版顺手，长文档读得稳，做出来的 PPT",
+      "points": 0
+    },
+    {
+      "title": "多会话并行控 Chrome 不打架：标签归属隔离、桌面输入互斥与第六色状态灯实战",
+      "url": "https://juejin.cn/post/7715391159489839104",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-05",
+      "summary": "多会话并行控 Chrome 如何不打架？拆解基于 CDP targetId 的双向 MCP 代理标签隔离、词法级 Hook 桌面输入租约互斥锁，以及带 15 秒防闪烁保持窗的第六色终端状态灯实战。",
+      "points": 0
+    },
+    {
+      "title": "本机 AGY 环境备份、跨平台改造与新机一键初始化实战",
+      "url": "https://juejin.cn/post/7715391159489478656",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-05",
+      "summary": "把 1.4 GB ~/.gemini 浓缩成 1.1 MB 私有备份库：拆解白名单 sync.py、多机 JSON 合并、防泄密门禁、跨平台改造、Chrome 扩展锁 ID 与一键 init.sh。",
+      "points": 0
+    },
     {
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://news.ycombinator.com/item?id=50762585",
@@ -562,16 +792,6 @@
       "points": 0
     },
     {
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-12-02",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varie…",
-      "points": 0
-    },
-    {
       "title": "TorchCodec 1.0: The Media Layer of PyTorch",
       "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/",
       "source": "pytorch",
@@ -579,6 +799,16 @@
       "kind": "official",
       "date": "2026-12-02",
       "summary": "TorchCodec 1.0 is here! TorchCodec started out as a video decoding library with a simple goal: efficiently tur…",
+      "points": 0
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-02",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varie…",
       "points": 0
     },
     {

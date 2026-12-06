@@ -1,51 +1,51 @@
 {
-  "date": "2026-12-05",
-  "headline": "Did AI rediscover a  ｜ Intellectual Debt Af ｜ Claude still falls f ｜ C64 3D first person  ｜ Who is accountable f",
+  "date": "2026-12-06",
+  "headline": "Mistral Vibe: The co ｜ Brazil Sends Google  ｜ OpenAI mcpfs: MCP Fi ｜ AI-Driven Scam Econo ｜ Just know stuff, or ",
   "items": [
     {
-      "track": "模型",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "event": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50762585",
+      "track": "AI Coding",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "event": "Mistral Vibe: The coding agent for chonky codebases",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50774578",
       "source_name": "Hacker News",
       "tags": []
     },
     {
       "track": "模型",
-      "title": "Intellectual Debt After Generative AI",
-      "event": "Intellectual Debt After Generative AI",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "event": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50757517",
+      "source": "https://news.ycombinator.com/item?id=50777949",
       "source_name": "Hacker News",
       "tags": []
     },
     {
-      "track": "模型",
-      "title": "Claude still falls for old jailbreak exploits",
-      "event": "Claude still falls for old jailbreak exploits",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50764475",
+      "track": "Agent",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "event": "OpenAI mcpfs: MCP Filesystem Tools",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50773105",
       "source_name": "Hacker News",
       "tags": [
-        "Claude"
+        "MCP"
       ]
     },
     {
       "track": "模型",
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "event": "C64 3D first person game written in assembly by an LLM",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "event": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50765708",
+      "source": "https://news.ycombinator.com/item?id=50773867",
       "source_name": "Hacker News",
       "tags": []
     },
     {
       "track": "模型",
-      "title": "Who is accountable for the acts of AI systems?",
-      "event": "Who is accountable for the acts of AI systems?",
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "event": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50765531",
+      "source": "https://news.ycombinator.com/item?id=50773386",
       "source_name": "Hacker News",
       "tags": []
     }
