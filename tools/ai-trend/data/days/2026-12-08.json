@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-08",
+  "headline": "AI circular financin ｜ 一天 3 万次合并，回滚率反而降了 40 ｜ AI Office 遍地开花，却不敢用于 ｜ Ask HN: Is AI \"Skill ｜ Introducing training",
+  "items": [
+    {
+      "track": "模型",
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "event": "AI circular financing, mapped: is there an AI bubble?",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50802529",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "AI Coding",
+      "title": "一天 3 万次合并，回滚率反而降了 40%：拆解 Anthropic 的 AI 时代代码评审体系",
+      "event": "朋友的团队上了 AI 编码后，PR 翻了三倍，评审沦为走过场，线上问题反而变多。而 Anthropic 在更极端的情况下——90% 代码由 AI 编写、日合并量从 2500 冲到 30000+——回滚",
+      "why": "该动态来自今日 AI 资讯聚合（掘金），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://juejin.cn/post/7716496930676228137",
+      "source_name": "掘金",
+      "tags": [
+        "代码"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "AI Office 遍地开花，却不敢用于生产？Opus 36 亿 token 实测 13 款编辑器的 Word 兼容性",
+      "event": "今年 AI Office 与开源文档编辑器遍地开花，却少有人敢用于生产：演示都不缺，缺的是让人放心用的依据。QuireKit 用 17 份 Word 文档、121 个特性探针，对 WPS、LibreO",
+      "why": "该动态来自今日 AI 资讯聚合（掘金），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://juejin.cn/post/7716491160890196006",
+      "source_name": "掘金",
+      "tags": [
+        "开源"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "event": "Last month at work we had some sharing sessions where people talked about their AI workflo",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50796504",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "event": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon …",
+      "why": "该动态来自今日 AI 资讯聚合（AWS ML Blog），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "source_name": "AWS ML Blog",
+      "tags": []
+    }
+  ],
+  "insights": []
+}
