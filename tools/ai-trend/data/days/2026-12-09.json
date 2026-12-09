@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-09",
+  "headline": "2026 具身智能路线大复盘：喧嚣退潮后 ｜ On Donald Knuth’s le ｜ State of AI, 2026 ｜ Local LLM developmen ｜ Copilot Fusion",
+  "items": [
+    {
+      "track": "具身智能",
+      "title": "2026 具身智能路线大复盘：喧嚣退潮后，哪条路径能真正留在牌桌上？｜专访视启未来CEO张磊",
+      "event": "2026 具身智能路线大复盘：喧嚣退潮后，哪条路径能真正留在牌桌上？｜专访视启未来CEO张磊",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「具身智能」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/kupGRTduJe8RMW5qizd9?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
+      "tags": [
+        "具身"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "event": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50809071",
+      "source_name": "Hacker News",
+      "tags": [
+        "Claude"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "State of AI, 2026",
+      "event": "State of AI, 2026",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50810899",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Local LLM development is here?",
+      "event": "Local LLM development is here?",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50806994",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "AI Coding",
+      "title": "Copilot Fusion",
+      "event": "Copilot Fusion",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50811663",
+      "source_name": "Hacker News",
+      "tags": [
+        "Copilot"
+      ]
+    }
+  ],
+  "insights": []
+}

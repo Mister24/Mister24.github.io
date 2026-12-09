@@ -1,6 +1,76 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "items": [
+    {
+      "title": "2026 具身智能路线大复盘：喧嚣退潮后，哪条路径能真正留在牌桌上？｜专访视启未来CEO张磊",
+      "url": "https://www.infoq.cn/article/kupGRTduJe8RMW5qizd9?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-09",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://news.ycombinator.com/item?id=50809071",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-08",
+      "summary": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "points": 609
+    },
+    {
+      "title": "State of AI, 2026",
+      "url": "https://news.ycombinator.com/item?id=50810899",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-08",
+      "summary": "State of AI, 2026",
+      "points": 274
+    },
+    {
+      "title": "Local LLM development is here?",
+      "url": "https://news.ycombinator.com/item?id=50806994",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-08",
+      "summary": "Local LLM development is here?",
+      "points": 220
+    },
+    {
+      "title": "Copilot Fusion",
+      "url": "https://news.ycombinator.com/item?id=50811663",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-08",
+      "summary": "Copilot Fusion",
+      "points": 143
+    },
+    {
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://news.ycombinator.com/item?id=50813672",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-08",
+      "summary": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "points": 143
+    },
+    {
+      "title": "Why I worry about superhuman AI persuasion",
+      "url": "https://news.ycombinator.com/item?id=50813038",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-08",
+      "summary": "Why I worry about superhuman AI persuasion",
+      "points": 43
+    },
     {
       "title": "AI circular financing, mapped: is there an AI bubble?",
       "url": "https://news.ycombinator.com/item?id=50802529",
@@ -10,6 +80,276 @@
       "date": "2026-12-08",
       "summary": "AI circular financing, mapped: is there an AI bubble?",
       "points": 34
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-08",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and t…",
+      "points": 0
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-08",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build soft…",
+      "points": 0
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-08",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continu…",
+      "points": 0
+    },
+    {
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-08",
+      "summary": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with …",
+      "points": 0
+    },
+    {
+      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-08",
+      "summary": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in o…",
+      "points": 0
+    },
+    {
+      "title": "How CentralSquare builds and tests software with AI-driven development",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-08",
+      "summary": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, usi…",
+      "points": 0
+    },
+    {
+      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-08",
+      "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbo…",
+      "points": 0
+    },
+    {
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-08",
+      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent…",
+      "points": 0
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-08",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose …",
+      "points": 0
+    },
+    {
+      "title": "硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”",
+      "url": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-08",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
+      "url": "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-08",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "700万行引擎用AI几周重写5遍、性能暴涨900倍：智能体只改进1%，游戏的灵魂依然靠手写",
+      "url": "https://www.infoq.cn/article/SmCqbOdFjDCoRGBVKeFJ?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-08",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "【技术开放麦】202 种方言、99 种语言，讯飞语音大模型到底有多能听？",
+      "url": "https://www.infoq.cn/article/dAKBfMI3NSLxcRyimKrp?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-08",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京",
+      "url": "https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-08",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-12-08",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break wide…",
+      "points": 0
+    },
+    {
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "url": "https://www.qbitai.com/2026/12/516051.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-08",
+      "summary": "把中国智算实战经验带向全球",
+      "points": 0
+    },
+    {
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "url": "https://www.qbitai.com/2026/12/516032.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-08",
+      "summary": "站到人与AI第一次交换意图的入口",
+      "points": 0
+    },
+    {
+      "title": "倒计时1天！明天一起MEET2027！",
+      "url": "https://www.qbitai.com/2026/12/515992.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-08",
+      "summary": "就在明天，不见不散！",
+      "points": 0
+    },
+    {
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+      "url": "https://www.qbitai.com/2026/12/515980.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-08",
+      "summary": "守护从终端到边缘的核心数据资产",
+      "points": 0
+    },
+    {
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-08",
+      "summary": "87美元搓出复杂3D大作",
+      "points": 0
+    },
+    {
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-08",
+      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "points": 0
+    },
+    {
+      "title": "Elastic nightshift AI SRE 现已开放技术预览：排查每条告警，并主动监测告警规则未覆盖的问题",
+      "url": "https://juejin.cn/post/7716844684622774282",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-08",
+      "summary": "作者：来自 Elastic Luca Wintergerst 在 Elastic Observability Serverless 项目 中启用 Elastic nightshift。无论数据存放在哪",
+      "points": 0
+    },
+    {
+      "title": "教智能体做梦：Elastic Context Engine 的四个记忆 API",
+      "url": "https://juejin.cn/post/7716830688976830502",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-08",
+      "summary": "作者：来自 Elastic Kathleen DeRusso 智能体 记忆通过普通 HTTP 提供，任何智能体运行框架都可以接入。原始对话记录会保留在会话记忆存储中，直到「做梦」流程从中提炼出值得保留",
+      "points": 0
+    },
+    {
+      "title": "AWS 如何建设 AI 基础设施？对话亚马逊 CTO Werner Vogels",
+      "url": "https://juejin.cn/post/7716808229381406747",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-08",
+      "summary": "亚马逊 CTO Werner Vogels 对话《硅谷101》，复盘 AWS 架构演进与 AI 基建布局，分享自研芯片、企业务实落地及工程验证之道。",
+      "points": 0
+    },
+    {
+      "title": "如何在 Carbon-based Coding 和 vibe coding 中寻找平衡？",
+      "url": "https://juejin.cn/post/7716753843430326315",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-08",
+      "summary": "自从上半年公司给每个人开通 Codex 会员之后，前两个月，大家似乎都沉浸在 AI 编程带来的快感中，探索各种 Skill、MCP，每天都在接触新的工具和玩法。",
+      "points": 0
+    },
+    {
+      "title": "用 agent swarm 调度 20 个 codex 同时运行 rust 重写 sqlite 和 redis",
+      "url": "https://juejin.cn/post/7716808229380997147",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-08",
+      "summary": "随着这一年以来 agent 的快速迭代，harness 工程越来越完善，很多工程师已经不满足每天调度 3-5 个 agent 执行任务了。 一方面这些 agent 串行执行，遇到可以并行的任务，太慢了",
+      "points": 0
+    },
+    {
+      "title": "【轻量化复现大模型 / π0.5】（6）训练 & 推理",
+      "url": "https://juejin.cn/post/7716736054167289890",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-08",
+      "summary": "【轻量化复现大模型 / π0.5】（6）训练 & 推理 0x00 概要 0x01 关键特色 1.1 训练和推理是否也分两步？ 1.2 Action 处理全过程 0x02 训练 2.1 数据流 2.2",
+      "points": 0
     },
     {
       "title": "一天 3 万次合并，回滚率反而降了 40%：拆解 Anthropic 的 AI 时代代码评审体系",
@@ -62,6 +402,46 @@
       "points": 0
     },
     {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-07",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "points": 0
+    },
+    {
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-12-07",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I'v…",
+      "points": 0
+    },
+    {
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-12-07",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for …",
+      "points": 0
+    },
+    {
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-12-07",
+      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", …",
+      "points": 0
+    },
+    {
       "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
       "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
       "source": "aws",
@@ -99,16 +479,6 @@
       "kind": "official",
       "date": "2026-12-07",
       "summary": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know…",
-      "points": 0
-    },
-    {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "google",
-      "source_name": "Google Blog",
-      "kind": "official",
-      "date": "2026-12-07",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
       "points": 0
     },
     {
@@ -169,16 +539,6 @@
       "kind": "cn",
       "date": "2026-12-07",
       "summary": "",
-      "points": 0
-    },
-    {
-      "title": "LLM UI Smells & How to Avoid Them",
-      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "source": "simon",
-      "source_name": "Simon Willison",
-      "kind": "community",
-      "date": "2026-12-07",
-      "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", …",
       "points": 0
     },
     {
@@ -352,36 +712,6 @@
       "points": 0
     },
     {
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-12-03",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing…",
-      "points": 0
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-12-03",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and…",
-      "points": 0
-    },
-    {
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-12-03",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping le…",
-      "points": 0
-    },
-    {
       "title": "From Models to Moments: What Developers Built During ExecuTorch Hackathon",
       "url": "https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon/",
       "source": "pytorch",
@@ -432,6 +762,36 @@
       "points": 0
     },
     {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-03",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing…",
+      "points": 0
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-03",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and…",
+      "points": 0
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-03",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping le…",
+      "points": 0
+    },
+    {
       "title": "TorchCodec 1.0: The Media Layer of PyTorch",
       "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/",
       "source": "pytorch",
@@ -439,26 +799,6 @@
       "kind": "official",
       "date": "2026-12-02",
       "summary": "TorchCodec 1.0 is here! TorchCodec started out as a video decoding library with a simple goal: efficiently tur…",
-      "points": 0
-    },
-    {
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "kind": "official",
-      "date": "2026-12-01",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "kind": "official",
-      "date": "2026-12-01",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
       "points": 0
     },
     {
@@ -479,6 +819,26 @@
       "kind": "official",
       "date": "2026-12-01",
       "summary": "High-performance GPU kernels are rarely one-size-fits-all. Their optimization strategies are impacted by GPU a…",
+      "points": 0
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "kind": "official",
+      "date": "2026-12-01",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "kind": "official",
+      "date": "2026-12-01",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
       "points": 0
     },
     {
