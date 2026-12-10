@@ -1,24 +1,35 @@
 {
-  "date": "2026-12-09",
-  "headline": "2026 具身智能路线大复盘：喧嚣退潮后 ｜ On Donald Knuth’s le ｜ State of AI, 2026 ｜ Local LLM developmen ｜ Copilot Fusion",
+  "date": "2026-12-10",
+  "headline": "机器人开始自己改代码了！港大罗平团队成功 ｜ Theta – A foundation ｜ Kimi K3.1 Pro perfor ｜ How much water and e ｜ Google AI Ultra plan",
   "items": [
     {
       "track": "具身智能",
-      "title": "2026 具身智能路线大复盘：喧嚣退潮后，哪条路径能真正留在牌桌上？｜专访视启未来CEO张磊",
-      "event": "2026 具身智能路线大复盘：喧嚣退潮后，哪条路径能真正留在牌桌上？｜专访视启未来CEO张磊",
+      "title": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
+      "event": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
       "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「具身智能」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.infoq.cn/article/kupGRTduJe8RMW5qizd9?utm_source=rss&utm_medium=article",
+      "source": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
       "source_name": "InfoQ 中国",
       "tags": [
-        "具身"
+        "机器人",
+        "代码",
+        "GPT"
       ]
     },
     {
       "track": "模型",
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "event": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "event": "Theta – A foundation model trained on neural network weights directly",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50809071",
+      "source": "https://news.ycombinator.com/item?id=50823377",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "event": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50826435",
       "source_name": "Hacker News",
       "tags": [
         "Claude"
@@ -26,32 +37,21 @@
     },
     {
       "track": "模型",
-      "title": "State of AI, 2026",
-      "event": "State of AI, 2026",
+      "title": "How much water and electricity does AI use?",
+      "event": "How much water and electricity does AI use?",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50810899",
-      "source_name": "Hacker News",
-      "tags": []
-    },
-    {
-      "track": "模型",
-      "title": "Local LLM development is here?",
-      "event": "Local LLM development is here?",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50806994",
+      "source": "https://news.ycombinator.com/item?id=50828791",
       "source_name": "Hacker News",
       "tags": []
     },
     {
       "track": "AI Coding",
-      "title": "Copilot Fusion",
-      "event": "Copilot Fusion",
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "event": "Google AI Ultra plan in eligible coding agents",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50811663",
+      "source": "https://news.ycombinator.com/item?id=50830140",
       "source_name": "Hacker News",
-      "tags": [
-        "Copilot"
-      ]
+      "tags": []
     }
   ],
   "insights": []

@@ -1,6 +1,296 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "items": [
+    {
+      "title": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
+      "url": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-10",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://news.ycombinator.com/item?id=50823377",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-09",
+      "summary": "Theta – A foundation model trained on neural network weights directly",
+      "points": 463
+    },
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://news.ycombinator.com/item?id=50826435",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-09",
+      "summary": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "points": 276
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://news.ycombinator.com/item?id=50828791",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-09",
+      "summary": "How much water and electricity does AI use?",
+      "points": 129
+    },
+    {
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://news.ycombinator.com/item?id=50830140",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-09",
+      "summary": "Google AI Ultra plan in eligible coding agents",
+      "points": 28
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-09",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account…",
+      "points": 0
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-09",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve …",
+      "points": 0
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-09",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the f…",
+      "points": 0
+    },
+    {
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-09",
+      "summary": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, …",
+      "points": 0
+    },
+    {
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-09",
+      "summary": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can bui…",
+      "points": 0
+    },
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-09",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and…",
+      "points": 0
+    },
+    {
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-09",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Afric…",
+      "points": 0
+    },
+    {
+      "title": "英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席",
+      "url": "https://www.infoq.cn/article/9difPfS5lKqh2oeP6yJP?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-09",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-09",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营",
+      "url": "https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-09",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理",
+      "url": "https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-09",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "DigitalOcean MicroVM 正式可用：通过隔离、可恢复的虚拟机简化智能体工作流",
+      "url": "https://www.infoq.cn/article/qDA1wQ4PuCjesyjQjSKq?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-09",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+      "url": "https://www.qbitai.com/2026/12/516225.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-09",
+      "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
+      "points": 0
+    },
+    {
+      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+      "url": "https://www.qbitai.com/2026/12/516214.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-09",
+      "summary": "白菜价满血MiniMax H3",
+      "points": 0
+    },
+    {
+      "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516191.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-09",
+      "summary": "技术闭环始终取决于核心业务场景。",
+      "points": 0
+    },
+    {
+      "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+      "url": "https://www.qbitai.com/2026/12/516185.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-09",
+      "summary": "构建智能的前沿，以及用智能去构建的前沿",
+      "points": 0
+    },
+    {
+      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+      "url": "https://www.qbitai.com/2026/12/516163.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-09",
+      "summary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+      "points": 0
+    },
+    {
+      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+      "url": "https://www.qbitai.com/2026/12/516148.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-09",
+      "summary": "全球大模型代码能力强弱分化明显",
+      "points": 0
+    },
+    {
+      "title": "用 AI Chat实现多级明细的业务自动化",
+      "url": "https://juejin.cn/post/7717157260724748298",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-09",
+      "summary": "以学生 Controller 的 update 为例，说明同一个 Action 如何提供给内置 Chat 和 MCP 客户端，再用一条消息登记培训记录和两门科目的成绩。",
+      "points": 0
+    },
+    {
+      "title": "Spring Boot + Netty 构建高并发即时通讯服务",
+      "url": "https://juejin.cn/post/7717134246784565275",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-09",
+      "summary": "目录 引子 前置科普 IO 模型的基础概念 Java 中的三种 IO 模型 初识 Netty 实时通讯技术方案选型 代码实现 小结 引子 Netty 作为异步事件驱动的网络框架，凭借出色的性能和设计，",
+      "points": 0
+    },
+    {
+      "title": "MiniMax M4 接进代码库之前，先跑这组成本与质量对照",
+      "url": "https://juejin.cn/post/7717105756041216042",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-09",
+      "summary": "一个模型能生成漂亮的交互页，说明它会写出能展示的产物。接进代码库要测的是另一件事：给同一份需求、同一组权限和同一套验收条件，谁更少返工？",
+      "points": 0
+    },
+    {
+      "title": "【轻量化复现大模型 / π0.5】（7）Transformer的作用",
+      "url": "https://juejin.cn/post/7717159951819767823",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-09",
+      "summary": "【轻量化复现大模型 / π0.5】（7）Transformer的作用 0x00 概要 0x01 历史演进脉络 1.1 架构结构 1.2 训练范式 1.3 优缺点对比 0x02 Transformer：",
+      "points": 0
+    },
+    {
+      "title": "「我不太确定」不该直接发给用户：置信度阈值触发人工审核，人把最后一道质量关（A04）",
+      "url": "https://juejin.cn/post/7717157260724535306",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-09",
+      "summary": "一、先看问题：模型自己都没把握，你还照发不误？ 前面 25 篇把系统做得\"扛得住\"了，但还剩一个纯质量问题： 模型答得含糊，系统照发——\"报销流程可能是这样……我不太确定\"，这种答案原样推给用户，信任",
+      "points": 0
+    },
+    {
+      "title": "从数据仓库到 AI 湖仓：数仓、数据湖、湖仓一体、流批一体的演进、技术栈与实战指南",
+      "url": "https://juejin.cn/post/7717105756041052202",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-09",
+      "summary": "数仓、数据湖、湖仓一体、流批一体不是四选一，而是两条轴。从三十年演进史讲到 Iceberg/Delta/Hudi/Paimon、Flink/Spark、Doris/StarRocks 的核心机制...",
+      "points": 0
+    },
     {
       "title": "2026 具身智能路线大复盘：喧嚣退潮后，哪条路径能真正留在牌桌上？｜专访视启未来CEO张磊",
       "url": "https://www.infoq.cn/article/kupGRTduJe8RMW5qizd9?utm_source=rss&utm_medium=article",
@@ -172,6 +462,16 @@
       "points": 0
     },
     {
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-12-08",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break wide…",
+      "points": 0
+    },
+    {
       "title": "硬件就位，超高清画质怎么跟上？火山引擎为 PICO 注入 AI 画质增强“引擎”",
       "url": "https://www.infoq.cn/article/iSXCj5Gk1wTTlZXIPPvi?utm_source=rss&utm_medium=article",
       "source": "infoq",
@@ -219,16 +519,6 @@
       "kind": "cn",
       "date": "2026-12-08",
       "summary": "",
-      "points": 0
-    },
-    {
-      "title": "Quoting Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "source": "simon",
-      "source_name": "Simon Willison",
-      "kind": "community",
-      "date": "2026-12-08",
-      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break wide…",
       "points": 0
     },
     {
@@ -382,26 +672,6 @@
       "points": 140
     },
     {
-      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
-      "source": "aws",
-      "source_name": "AWS ML Blog",
-      "kind": "official",
-      "date": "2026-12-07",
-      "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon …",
-      "points": 0
-    },
-    {
-      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
-      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
-      "source": "aws",
-      "source_name": "AWS ML Blog",
-      "kind": "official",
-      "date": "2026-12-07",
-      "summary": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up questio…",
-      "points": 0
-    },
-    {
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "source": "google",
@@ -439,6 +709,26 @@
       "kind": "community",
       "date": "2026-12-07",
       "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", …",
+      "points": 0
+    },
+    {
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-07",
+      "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon …",
+      "points": 0
+    },
+    {
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-07",
+      "summary": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up questio…",
       "points": 0
     },
     {
@@ -652,16 +942,6 @@
       "points": 87
     },
     {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-12-05",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s …",
-      "points": 0
-    },
-    {
       "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
       "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "source": "simon",
@@ -682,6 +962,26 @@
       "points": 0
     },
     {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-05",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s …",
+      "points": 0
+    },
+    {
+      "title": "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects",
+      "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/",
+      "source": "pytorch",
+      "source_name": "PyTorch",
+      "kind": "official",
+      "date": "2026-12-04",
+      "summary": "TL;DR Open source artificial intelligence advances most reliably when developers, researchers, and systems arc…",
+      "points": 0
+    },
+    {
       "title": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "source": "openai",
@@ -699,16 +999,6 @@
       "kind": "official",
       "date": "2026-12-04",
       "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for me…",
-      "points": 0
-    },
-    {
-      "title": "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects",
-      "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/",
-      "source": "pytorch",
-      "source_name": "PyTorch",
-      "kind": "official",
-      "date": "2026-12-04",
-      "summary": "TL;DR Open source artificial intelligence advances most reliably when developers, researchers, and systems arc…",
       "points": 0
     },
     {
