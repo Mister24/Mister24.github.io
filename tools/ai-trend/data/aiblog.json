@@ -1,6 +1,406 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "items": [
+    {
+      "title": "Qwen-SVG",
+      "url": "https://news.ycombinator.com/item?id=50837516",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-10",
+      "summary": "Qwen-SVG",
+      "points": 624
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "url": "https://news.ycombinator.com/item?id=50841026",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-10",
+      "summary": "Gemini Transcribe 1",
+      "points": 393
+    },
+    {
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://news.ycombinator.com/item?id=50843712",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-10",
+      "summary": "GitLab pushes a prompt injection to every instance",
+      "points": 337
+    },
+    {
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "url": "https://news.ycombinator.com/item?id=50843159",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-10",
+      "summary": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "points": 67
+    },
+    {
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled …",
+      "points": 0
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your a…",
+      "points": 0
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services…",
+      "points": 0
+    },
+    {
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched exp…",
+      "points": 0
+    },
+    {
+      "title": "Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan",
+      "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
+      "source": "pytorch",
+      "source_name": "PyTorch",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "Meta’s PyTorch team and NVIDIA sped up a workload modeled on Muse Spark Open pretraining by 4x on NVIDIA Vera …",
+      "points": 0
+    },
+    {
+      "title": "PyTorch Profiler Integration with Spyre",
+      "url": "https://pytorch.org/blog/pytorch-profiler-integration-with-spyre/",
+      "source": "pytorch",
+      "source_name": "PyTorch",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "TL;DR Earlier PyTorch Profiler supported accelerator profiling by requiring accelerator backends to check in b…",
+      "points": 0
+    },
+    {
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet…",
+      "points": 0
+    },
+    {
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova …",
+      "points": 0
+    },
+    {
+      "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each …",
+      "points": 0
+    },
+    {
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over …",
+      "points": 0
+    },
+    {
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and…",
+      "points": 0
+    },
+    {
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training…",
+      "points": 0
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's n…",
+      "points": 0
+    },
+    {
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writin…",
+      "points": 0
+    },
+    {
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "points": 0
+    },
+    {
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hea…",
+      "points": 0
+    },
+    {
+      "title": "从“被动适配”到“原生共创”：CANN 开源一年多后，中国 AI 基础软件跨过了哪道拐点？",
+      "url": "https://www.infoq.cn/article/OYSE3NNVrWl5ePedvHW5?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-10",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-10",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "url": "https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-10",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Claude 写了 800 行脚完成迁移，备份却挂了 48 小时：Yelp 复盘 EKS 上云的隐藏风险",
+      "url": "https://www.infoq.cn/article/CNexhxQG6zPA3WLMQH6K?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-10",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为",
+      "url": "https://www.infoq.cn/article/WWjEM1e1DwkN2rurjtje?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-10",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/I8B9oaV5fNTcLVdqd7dC?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-10",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-12-10",
+      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasonin…",
+      "points": 0
+    },
+    {
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "url": "https://www.qbitai.com/2026/12/516410.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-10",
+      "summary": "激辩Agent时代",
+      "points": 0
+    },
+    {
+      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+      "url": "https://www.qbitai.com/2026/12/516403.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-10",
+      "summary": "奖金和新股票也暂停了",
+      "points": 0
+    },
+    {
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+      "url": "https://www.qbitai.com/2026/12/516393.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-10",
+      "summary": "触觉训练数据暴涨近10倍",
+      "points": 0
+    },
+    {
+      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+      "url": "https://www.qbitai.com/2026/12/516330.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-10",
+      "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+      "points": 0
+    },
+    {
+      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+      "url": "https://www.qbitai.com/2026/12/516326.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-10",
+      "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+      "points": 0
+    },
+    {
+      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+      "url": "https://www.qbitai.com/2026/12/516318.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-10",
+      "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+      "points": 0
+    },
+    {
+      "title": "痛苦系列 | DSP-05 反馈与共振：IIR 滤波器设计与定点量化",
+      "url": "https://juejin.cn/post/7717548407396892715",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-10",
+      "summary": "前言：当有限算力撞上窄过渡带 在《痛苦系列 04》中，我们深入剖析了 FIR 滤波器的设计逻辑。凭借有限长冲激响应（无反馈极点）与中心对称结构，FIR 能够以极其优雅的方式同时换取绝对的 BIBO 稳",
+      "points": 0
+    },
+    {
+      "title": "删掉 21 张表和一个登录系统：把 AI 办公客户端改成纯本地运行的完整复盘",
+      "url": "https://juejin.cn/post/7717555238781992987",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-10",
+      "summary": "一次真实的架构手术：删掉二十一张表和一整套登录态，把必须联网登录的 AI 客户端改成断网也能用的本地应用。文中给出 Provider 装配层代码、流式解析的正确写法，以及跨平台踩过的五个坑。",
+      "points": 0
+    },
+    {
+      "title": "Spring AI Agent 深度解读：当 Agent 变成类型安全的图",
+      "url": "https://juejin.cn/post/7717523443017760811",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-10",
+      "summary": "An agent is a model plus a harness. 一个 agent，就是一个模型加一套挽具。挽具里最难工程化的那部分。",
+      "points": 0
+    },
+    {
+      "title": "Code Review？还Review个球啊！",
+      "url": "https://juejin.cn/post/7717548407396532267",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-10",
+      "summary": "你好呀，我是歪歪。 自从公司开始大力拥抱 AI 之后，内部要求超过 80% 的需求必须使用 AI 辅助开发。 效果确实立竿见影。 大家提交 PR 的频率明显提高，需求交付速度也比以前快了不少。但效率提",
+      "points": 0
+    },
+    {
+      "title": "以为能一键把项目翻译成 Rust？rust-anything 一行代码都不写",
+      "url": "https://juejin.cn/post/7717523443017695275",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-10",
+      "summary": "我装上它，是想拿到一份能用的 Rust 代码。结果它一行都不写。写代码的是 coding agent，它负责录下原版行为、回放对拍，再用 gate 决定这次重写能不能算完。",
+      "points": 0
+    },
+    {
+      "title": "【轻量化复现大模型 / π0.5】（8）FAST token的作用",
+      "url": "https://juejin.cn/post/7717555238781763611",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-10",
+      "summary": "【轻量化复现大模型 / π0.5】（8）FAST token的作用 0x00 概要 0.1 FAST 特性速览 0.2 训练 & 推理 0x01. FAST 的设计全景 1.1 面对的难点：为什么需要",
+      "points": 0
+    },
+    {
+      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+      "url": "https://news.ycombinator.com/item?id=50844617",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-10",
+      "summary": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+      "points": 0
+    },
     {
       "title": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
       "url": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
@@ -72,6 +472,36 @@
       "points": 0
     },
     {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-09",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and…",
+      "points": 0
+    },
+    {
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-09",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Afric…",
+      "points": 0
+    },
+    {
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-12-09",
+      "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-l…",
+      "points": 0
+    },
+    {
       "title": "How much water and electricity does AI use?",
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
       "source": "openai",
@@ -99,26 +529,6 @@
       "kind": "official",
       "date": "2026-12-09",
       "summary": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can bui…",
-      "points": 0
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "google",
-      "source_name": "Google Blog",
-      "kind": "official",
-      "date": "2026-12-09",
-      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and…",
-      "points": 0
-    },
-    {
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "source": "google",
-      "source_name": "Google Blog",
-      "kind": "official",
-      "date": "2026-12-09",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Afric…",
       "points": 0
     },
     {
@@ -372,6 +782,16 @@
       "points": 34
     },
     {
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-12-08",
+      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break wide…",
+      "points": 0
+    },
+    {
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
       "source": "openai",
@@ -459,16 +879,6 @@
       "kind": "official",
       "date": "2026-12-08",
       "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose …",
-      "points": 0
-    },
-    {
-      "title": "Quoting Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "source": "simon",
-      "source_name": "Simon Willison",
-      "kind": "community",
-      "date": "2026-12-08",
-      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break wide…",
       "points": 0
     },
     {
@@ -672,16 +1082,6 @@
       "points": 140
     },
     {
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "google",
-      "source_name": "Google Blog",
-      "kind": "official",
-      "date": "2026-12-07",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "points": 0
-    },
-    {
       "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
       "url": "https://simonwillison.net/2026/Dec/7/llm/",
       "source": "simon",
@@ -709,6 +1109,16 @@
       "kind": "community",
       "date": "2026-12-07",
       "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", …",
+      "points": 0
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-07",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
       "points": 0
     },
     {
@@ -1219,6 +1629,16 @@
       "kind": "official",
       "date": "2026-11-18",
       "summary": "",
+      "points": 0
+    },
+    {
+      "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+      "url": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+      "source": "meituan",
+      "source_name": "美团技术团队",
+      "kind": "cn",
+      "date": "",
+      "summary": "本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体…",
       "points": 0
     },
     {

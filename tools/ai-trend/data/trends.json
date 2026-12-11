@@ -1,56 +1,54 @@
 {
-  "date": "2026-12-10",
-  "headline": "机器人开始自己改代码了！港大罗平团队成功 ｜ Theta – A foundation ｜ Kimi K3.1 Pro perfor ｜ How much water and e ｜ Google AI Ultra plan",
+  "date": "2026-12-11",
+  "headline": "Qwen-SVG ｜ Gemini Transcribe 1 ｜ GitLab pushes a prom ｜ ZAYA1.5-8B-Diffusion ｜ Investing in San Fra",
   "items": [
     {
-      "track": "具身智能",
-      "title": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
-      "event": "机器人开始自己改代码了！港大罗平团队成功率提升近40%，超越 GPT-6 Astra",
-      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「具身智能」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.infoq.cn/article/KgVsHfX3OEDCkQ0rXELM?utm_source=rss&utm_medium=article",
-      "source_name": "InfoQ 中国",
+      "track": "模型",
+      "title": "Qwen-SVG",
+      "event": "Qwen-SVG",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50837516",
+      "source_name": "Hacker News",
       "tags": [
-        "机器人",
-        "代码",
-        "GPT"
+        "Qwen"
       ]
     },
     {
       "track": "模型",
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "event": "Theta – A foundation model trained on neural network weights directly",
+      "title": "Gemini Transcribe 1",
+      "event": "Gemini Transcribe 1",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50823377",
-      "source_name": "Hacker News",
-      "tags": []
-    },
-    {
-      "track": "模型",
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "event": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50826435",
+      "source": "https://news.ycombinator.com/item?id=50841026",
       "source_name": "Hacker News",
       "tags": [
-        "Claude"
+        "Gemini"
       ]
     },
     {
       "track": "模型",
-      "title": "How much water and electricity does AI use?",
-      "event": "How much water and electricity does AI use?",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "event": "GitLab pushes a prompt injection to every instance",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50828791",
+      "source": "https://news.ycombinator.com/item?id=50843712",
       "source_name": "Hacker News",
       "tags": []
     },
     {
       "track": "AI Coding",
-      "title": "Google AI Ultra plan in eligible coding agents",
-      "event": "Google AI Ultra plan in eligible coding agents",
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "event": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50830140",
+      "source": "https://news.ycombinator.com/item?id=50843159",
       "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Investing in San Francisco",
+      "event": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled …",
+      "why": "该动态来自今日 AI 资讯聚合（OpenAI），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source_name": "OpenAI",
       "tags": []
     }
   ],

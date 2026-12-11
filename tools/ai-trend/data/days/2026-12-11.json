@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-11",
+  "headline": "Qwen-SVG ｜ Gemini Transcribe 1 ｜ GitLab pushes a prom ｜ ZAYA1.5-8B-Diffusion ｜ Investing in San Fra",
+  "items": [
+    {
+      "track": "模型",
+      "title": "Qwen-SVG",
+      "event": "Qwen-SVG",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50837516",
+      "source_name": "Hacker News",
+      "tags": [
+        "Qwen"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "Gemini Transcribe 1",
+      "event": "Gemini Transcribe 1",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50841026",
+      "source_name": "Hacker News",
+      "tags": [
+        "Gemini"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "event": "GitLab pushes a prompt injection to every instance",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50843712",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "AI Coding",
+      "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "event": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50843159",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Investing in San Francisco",
+      "event": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled …",
+      "why": "该动态来自今日 AI 资讯聚合（OpenAI），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source_name": "OpenAI",
+      "tags": []
+    }
+  ],
+  "insights": []
+}
