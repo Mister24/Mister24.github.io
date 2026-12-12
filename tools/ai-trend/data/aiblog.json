@@ -1,6 +1,276 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "items": [
+    {
+      "title": "OpenAI 发布 GPT-6.3 As",
+      "url": "https://juejin.cn/post/7717880494365818943",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-12",
+      "summary": "北京时间 12 日凌晨，OpenAI 发布 GPT-6.3 Astra。它在 Terminal-Bench 4.1 上拿到 67.3%，同一张表里 Claude Fable 5.2 是 65.8%；这",
+      "points": 0
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://news.ycombinator.com/item?id=50857431",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-11",
+      "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418",
+      "points": 1004
+    },
+    {
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://news.ycombinator.com/item?id=50850418",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-11",
+      "summary": "OpenFace – A permanent archive for open-source AI models",
+      "points": 851
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://news.ycombinator.com/item?id=50855390",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-11",
+      "summary": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "points": 301
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://news.ycombinator.com/item?id=50859326",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-11",
+      "summary": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "points": 178
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://news.ycombinator.com/item?id=50855968",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-11",
+      "summary": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "points": 167
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-11",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "points": 0
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-11",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engine…",
+      "points": 0
+    },
+    {
+      "title": "Save the Dates for PyTorch Conferences in 2027",
+      "url": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/",
+      "source": "pytorch",
+      "source_name": "PyTorch",
+      "kind": "official",
+      "date": "2026-12-11",
+      "summary": "Expanding our footprint, PyTorch Conference will bring the global open source AI community together across Eur…",
+      "points": 0
+    },
+    {
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-11",
+      "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS serv…",
+      "points": 0
+    },
+    {
+      "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+      "url": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-11",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+      "url": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-11",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-11",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "DoorDash 把大模型搜索费用砍了 98%，但拼信息时效性，还是原生搜索赢了",
+      "url": "https://www.infoq.cn/article/kgAOT6gg1xsOzKKoGUsp?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-11",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Anthropic 换掉 Git，OpenAI 重做 Git 后端：AI 写代码越来越快，Git 还能跟上吗？",
+      "url": "https://www.infoq.cn/article/2ZMMMXa3cjke0K7SVW5P?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-11",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "AI Friendly 架构：大规模微服务的可读性实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/DDXqFAMWS2BhDqhbMax7?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-11",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-11",
+      "summary": "两款语音模型，一并放送",
+      "points": 0
+    },
+    {
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-11",
+      "summary": "SenseNova Realita",
+      "points": 0
+    },
+    {
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-11",
+      "summary": "“部分前沿研究能力超出预期”",
+      "points": 0
+    },
+    {
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "url": "https://www.qbitai.com/2026/12/516554.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-11",
+      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+      "points": 0
+    },
+    {
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "url": "https://www.qbitai.com/2026/12/516549.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-11",
+      "summary": "攻坚整机推理、端云协同与内生安全三道关",
+      "points": 0
+    },
+    {
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "url": "https://www.qbitai.com/2026/12/516523.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-11",
+      "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
+      "points": 0
+    },
+    {
+      "title": "Anthropic 的工程师如何把想法做成 AI 智能体",
+      "url": "https://juejin.cn/post/7717897013388525577",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-11",
+      "summary": "Anthropic 前线部署工程团队与企业客户协作，用五阶段、十三步的可重复流程，把单个智能体从用例遴选、设计、评测与签批一路推进到受监管行业中的生产环境。",
+      "points": 0
+    },
+    {
+      "title": "邮件怎么变成待办，而不是误发风险",
+      "url": "https://juejin.cn/post/7717923293223698470",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-11",
+      "summary": "让 AI 处理邮件，最大的风险不是「读不懂」，而是「读懂了就自动去办」——尤其当邮件里写着「请转发给某人」「请付款」「请执行附件」时。 结论先行：邮件处理的正确姿势是「转待办」，不是「自动办」。三条铁",
+      "points": 0
+    },
+    {
+      "title": "关于掘金 Web 端首页内容分类调整的公告",
+      "url": "https://juejin.cn/post/7717923293223649318",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-11",
+      "summary": "关于掘金 Web 端首页内容分类调整的公告 为便于用户按主题浏览内容，掘金 Web 端首页分类现作如下调整： 新增「AI 编程」分类，集中展示 AI 编程相关内容。 将原「iOS」和「Android」",
+      "points": 0
+    },
+    {
+      "title": "【轻量化复刻大模型 / π0.5】（9）VLA 仿真接入梳理",
+      "url": "https://juejin.cn/post/7717897013387837449",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-11",
+      "summary": "【轻量化复刻大模型 / π0.5】（9）VLA 仿真接入梳理 0x00. 一句话概览 0x01. 背景与约束 1.1 现状 1.2 官方 openpi 的做法（参考而非照搬） 1.3 硬约束 0x02",
+      "points": 0
+    },
+    {
+      "title": "一个 Electron 桌面端，怎么把「云 AI 办公」整套搬到本机跑？——AI Mate 架构拆解",
+      "url": "https://juejin.cn/post/7717924574779736102",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-11",
+      "summary": "零登录、零后台、Key 存系统密钥箱、直连任意 OpenAI 兼容端点。拆解 AI Mate 的三层骨架、13 家厂商协议收敛、双模式接入、平台抽象层，以及办公文档生产真正的坑。",
+      "points": 0
+    },
     {
       "title": "Qwen-SVG",
       "url": "https://news.ycombinator.com/item?id=50837516",
@@ -10,6 +280,16 @@
       "date": "2026-12-10",
       "summary": "Qwen-SVG",
       "points": 624
+    },
+    {
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://news.ycombinator.com/item?id=50836838",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-10",
+      "summary": "DeepSeek weighs $250B IPO, filing by February",
+      "points": 459
     },
     {
       "title": "Gemini Transcribe 1",
@@ -152,16 +432,6 @@
       "points": 0
     },
     {
-      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
-      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
-      "source": "aws",
-      "source_name": "AWS ML Blog",
-      "kind": "official",
-      "date": "2026-12-10",
-      "summary": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training…",
-      "points": 0
-    },
-    {
       "title": "New updates to SynthID Detector",
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "source": "google",
@@ -199,6 +469,26 @@
       "kind": "official",
       "date": "2026-12-10",
       "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hea…",
+      "points": 0
+    },
+    {
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-12-10",
+      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasonin…",
+      "points": 0
+    },
+    {
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-10",
+      "summary": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training…",
       "points": 0
     },
     {
@@ -259,16 +549,6 @@
       "kind": "cn",
       "date": "2026-12-10",
       "summary": "",
-      "points": 0
-    },
-    {
-      "title": "Quoting Claude Model 4",
-      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-      "source": "simon",
-      "source_name": "Simon Willison",
-      "kind": "community",
-      "date": "2026-12-10",
-      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasonin…",
       "points": 0
     },
     {
@@ -452,26 +732,6 @@
       "points": 28
     },
     {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-12-09",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account…",
-      "points": 0
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-12-09",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve …",
-      "points": 0
-    },
-    {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "source": "google",
@@ -499,6 +759,26 @@
       "kind": "community",
       "date": "2026-12-09",
       "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-l…",
+      "points": 0
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-09",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account…",
+      "points": 0
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-09",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve …",
       "points": 0
     },
     {

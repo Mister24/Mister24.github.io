@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-12",
+  "headline": "OpenAI 发布 GPT-6.3 As ｜ GPT-6.3 Astra ｜ OpenFace – A permane ｜ Claude suspected I w ｜ GPT-6.3 Astra is 1 p",
+  "items": [
+    {
+      "track": "模型",
+      "title": "OpenAI 发布 GPT-6.3 As",
+      "event": "北京时间 12 日凌晨，OpenAI 发布 GPT-6.3 Astra。它在 Terminal-Bench 4.1 上拿到 67.3%，同一张表里 Claude Fable 5.2 是 65.8%；这",
+      "why": "该动态来自今日 AI 资讯聚合（掘金），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://juejin.cn/post/7717880494365818943",
+      "source_name": "掘金",
+      "tags": [
+        "GPT",
+        "Claude"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "GPT-6.3 Astra",
+      "event": "https://x.com/ArtificialAnlys/status/2131467792155312418",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50857431",
+      "source_name": "Hacker News",
+      "tags": [
+        "GPT"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "event": "OpenFace – A permanent archive for open-source AI models",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50850418",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "event": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50855390",
+      "source_name": "Hacker News",
+      "tags": [
+        "Claude"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "event": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50859326",
+      "source_name": "Hacker News",
+      "tags": [
+        "GPT",
+        "Claude"
+      ]
+    }
+  ],
+  "insights": []
+}
