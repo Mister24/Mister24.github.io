@@ -1,6 +1,196 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "items": [
+    {
+      "title": "一款让 AI 直接操作你手机的 Agent，Claude Code 接上就能用！",
+      "url": "https://juejin.cn/post/7718427401761603622",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-14",
+      "summary": "做过移动端自动化的同学，让 AI 帮你自动操作手机这件事，其实也就几条。要么自己用 adb 加 uiautomator 手搓，开 USB 调试、dump 一遍元素树、把坐标写进脚本。要么把模拟器挂给",
+      "points": 0
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://news.ycombinator.com/item?id=50879862",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-13",
+      "summary": "AI is writing the equivalent of the public internet every 15 days",
+      "points": 323
+    },
+    {
+      "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
+      "url": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-13",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
+      "url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-13",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-13",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
+      "url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-13",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-12-13",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most…",
+      "points": 0
+    },
+    {
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "url": "https://www.qbitai.com/2026/12/516918.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-13",
+      "summary": "如何组织智能成为关键命题",
+      "points": 0
+    },
+    {
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516805.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-13",
+      "summary": "量子计算将以“双指数规律”增长",
+      "points": 0
+    },
+    {
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516849.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-13",
+      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+      "points": 0
+    },
+    {
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "url": "https://www.qbitai.com/2026/12/516837.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-13",
+      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+      "points": 0
+    },
+    {
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516815.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-13",
+      "summary": "“AI时代的奈飞正在冉冉升起”",
+      "points": 0
+    },
+    {
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "url": "https://www.qbitai.com/2026/12/516751.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-13",
+      "summary": "数学家已验证",
+      "points": 0
+    },
+    {
+      "title": "XXL-AI v2.0.0 发布｜AI应用开发平台（新Bot助理、知识库强化、会话模型重构）",
+      "url": "https://juejin.cn/post/7718388156839985203",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-13",
+      "summary": "XXL-AI 是一个「云本结合」的 AI Agent 开发平台，提供两种同源同品牌、能力互补的交付形态，可按团队规模与使用场景独立选用，也可组合使用：",
+      "points": 0
+    },
+    {
+      "title": "把多台电脑组成 Agent 集群，让 Codex、Claude、Antigravity完美协同，太爽了",
+      "url": "https://juejin.cn/post/7718419354594000923",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-13",
+      "summary": "大家好，我是苍何。 最近以 Orca 为首的 ADE 工具（Agentic Development Environment）非常火。 ADE 你可以简单理解为，把 Claude Code、Codex、",
+      "points": 0
+    },
+    {
+      "title": "用 AI 做的 HTML 报告和原型，怎么安全、快速地发给别人看？",
+      "url": "https://juejin.cn/post/7718358221707722779",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-13",
+      "summary": "发微信打不开、丢公网不放心、买权限工具太重——我开源了 mshare，把本地 HTML 报告、交互原型和前端预览变成带密码、默认 7 天自动过期的私有链接，完整跑在自己的 Cloudflare 免费账",
+      "points": 0
+    },
+    {
+      "title": "AI 都快把软件做成白菜价了，为什么还有人愿意花钱买软件？",
+      "url": "https://juejin.cn/post/7718388156839968819",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-13",
+      "summary": "大家好，我是苍何。 这一年，不管是给我自己，还是帮身边的朋友，我用 AI 做出来的软件越来越多。 以前得拉几个人干上半个月的东西，现在一下午就能跑起来，甚至不懂代码的朋友也能自己搓个工具。 做软件这件",
+      "points": 0
+    },
+    {
+      "title": "AI 会写界面之后，组件库的竞争方向反了",
+      "url": "https://juejin.cn/post/7718379947174363170",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-13",
+      "summary": "能编码成规则的才存在／你的命名再优雅，只要不像它见过的，就会被写错／禁止解决不了长尾，只有收费可以／一个能进周报的数字，比一百条规范有用／工具越强，约束越值钱。",
+      "points": 0
+    },
+    {
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "url": "https://news.ycombinator.com/item?id=50881178",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-13",
+      "summary": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "points": 0
+    },
     {
       "title": "Java 程序员搞 Agent：8 个核心概念讲透，从面试吹牛到生产落地",
       "url": "https://juejin.cn/post/7718018167831560226",
@@ -10,6 +200,16 @@
       "date": "2026-12-13",
       "summary": "上周团队接了个\"智能客服 Agent\"的需求，本以为调调大模型 API 就完事，结果上线第一周：模型半夜在两个工具之间来回横跳，token 账单直接炸了。折腾一圈才明白——Agent 不是一个更聪明的",
       "points": 0
+    },
+    {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://news.ycombinator.com/item?id=50869724",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-12",
+      "summary": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "points": 389
     },
     {
       "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
@@ -232,26 +432,6 @@
       "points": 0
     },
     {
-      "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
-      "url": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-11",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
-      "url": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-11",
-      "summary": "",
-      "points": 0
-    },
-    {
       "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
       "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
       "source": "simon",
@@ -279,6 +459,26 @@
       "kind": "community",
       "date": "2026-12-11",
       "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql …",
+      "points": 0
+    },
+    {
+      "title": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
+      "url": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-11",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验",
+      "url": "https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-11",
+      "summary": "",
       "points": 0
     },
     {
