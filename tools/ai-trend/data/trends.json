@@ -1,56 +1,61 @@
 {
-  "date": "2026-12-14",
-  "headline": "一款让 AI 直接操作你手机的 Agen ｜ AI is writing the eq ｜ 用了 AI，为什么还不是 AI Nati ｜ CircleCI 扩展智能测试能力，降低 ｜ 机密计算赋能智能体可信的技术探索与实践｜",
+  "date": "2026-12-15",
+  "headline": "🔥🔥别再让 LLM 决定关键执行顺序：用 ｜ DeepSeek-v4.1-Flash- ｜ Gemini Agent ｜ Agent Orange associa ｜ How AI is impacting ",
   "items": [
     {
       "track": "Agent",
-      "title": "一款让 AI 直接操作你手机的 Agent，Claude Code 接上就能用！",
-      "event": "做过移动端自动化的同学，让 AI 帮你自动操作手机这件事，其实也就几条。要么自己用 adb 加 uiautomator 手搓，开 USB 调试、dump 一遍元素树、把坐标写进脚本。要么把模拟器挂给",
+      "title": "🔥🔥别再让 LLM 决定关键执行顺序：用 LangGraph StateGraph 把 Agent 失控风险关进流程图",
+      "event": "在企业 Agent 开发中，有一类需求看起来很简单，却很容易在上线后暴露风险：业务要求严格按照指定顺序执行，系统却把下一步做什么交给了 LLM。LLM 适合处理自然语言理解、意图识别和复杂推理。Sta",
       "why": "该动态来自今日 AI 资讯聚合（掘金），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://juejin.cn/post/7718427401761603622",
+      "source": "https://juejin.cn/post/7719046676643692587",
       "source_name": "掘金",
       "tags": [
         "Agent",
-        "Claude"
+        "推理"
       ]
     },
     {
       "track": "模型",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "event": "AI is writing the equivalent of the public internet every 15 days",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "event": "DeepSeek-v4.1-Flash-1214",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50879862",
+      "source": "https://news.ycombinator.com/item?id=50889013",
       "source_name": "Hacker News",
-      "tags": []
-    },
-    {
-      "track": "模型",
-      "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
-      "event": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
-      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr?utm_source=rss&utm_medium=article",
-      "source_name": "InfoQ 中国",
-      "tags": []
-    },
-    {
-      "track": "模型",
-      "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
-      "event": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
-      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article",
-      "source_name": "InfoQ 中国",
-      "tags": []
+      "tags": [
+        "DeepSeek"
+      ]
     },
     {
       "track": "Agent",
-      "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
-      "event": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
-      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article",
-      "source_name": "InfoQ 中国",
+      "title": "Gemini Agent",
+      "event": "Gemini Agent",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50893169",
+      "source_name": "Hacker News",
       "tags": [
-        "智能体"
+        "Agent",
+        "Gemini"
       ]
+    },
+    {
+      "track": "Agent",
+      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+      "event": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50892628",
+      "source_name": "Hacker News",
+      "tags": [
+        "Agent"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "How AI is impacting Math 55 at Harvard",
+      "event": "https://archive.is/pTXxN",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50886353",
+      "source_name": "Hacker News",
+      "tags": []
     }
   ],
   "insights": []
