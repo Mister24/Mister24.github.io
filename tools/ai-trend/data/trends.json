@@ -1,61 +1,57 @@
 {
-  "date": "2026-12-15",
-  "headline": "🔥🔥别再让 LLM 决定关键执行顺序：用 ｜ DeepSeek-v4.1-Flash- ｜ Gemini Agent ｜ Agent Orange associa ｜ How AI is impacting ",
+  "date": "2026-12-16",
+  "headline": "Skill 路由优化：Agent 选错  ｜ 🔥🔥Agent 执行中断了怎么办？必须掌 ｜ CVS's Mandatory Pres ｜ Go Contributions in  ｜ Gemini Decision 2",
   "items": [
     {
       "track": "Agent",
-      "title": "🔥🔥别再让 LLM 决定关键执行顺序：用 LangGraph StateGraph 把 Agent 失控风险关进流程图",
-      "event": "在企业 Agent 开发中，有一类需求看起来很简单，却很容易在上线后暴露风险：业务要求严格按照指定顺序执行，系统却把下一步做什么交给了 LLM。LLM 适合处理自然语言理解、意图识别和复杂推理。Sta",
+      "title": "Skill 路由优化：Agent 选错 Skill 时，如何用归因驱动 description 自进化",
+      "event": "Agent 选错 Skill，是每个做过多 Skill 系统的团队都遇到过的尴尬。 用户问\"帮我查一下上周的订单汇总\"，Agent 却调了一个\"发送通知\"的 Skill。",
       "why": "该动态来自今日 AI 资讯聚合（掘金），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://juejin.cn/post/7719046676643692587",
+      "source": "https://juejin.cn/post/7719401527127916598",
       "source_name": "掘金",
       "tags": [
-        "Agent",
-        "推理"
-      ]
-    },
-    {
-      "track": "模型",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "event": "DeepSeek-v4.1-Flash-1214",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50889013",
-      "source_name": "Hacker News",
-      "tags": [
-        "DeepSeek"
+        "Agent"
       ]
     },
     {
       "track": "Agent",
-      "title": "Gemini Agent",
-      "event": "Gemini Agent",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50893169",
-      "source_name": "Hacker News",
-      "tags": [
-        "Agent",
-        "Gemini"
-      ]
-    },
-    {
-      "track": "Agent",
-      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
-      "event": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50892628",
-      "source_name": "Hacker News",
+      "title": "🔥🔥Agent 执行中断了怎么办？必须掌握 LangGraph 的持久化、中断恢复与流式输出",
+      "event": "一个 Agent 工作流终于按下面几步跑通了，但只要服务重启、审批介入或连接断开，它就可能从“可演示” 瞬间退回 “不可用”。 查询商品库存。 找到符合优先级的仓库。 预留库存。 返回执行结果。 真正",
+      "why": "该动态来自今日 AI 资讯聚合（掘金），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://juejin.cn/post/7719415435871109156",
+      "source_name": "掘金",
       "tags": [
         "Agent"
       ]
     },
     {
       "track": "模型",
-      "title": "How AI is impacting Math 55 at Harvard",
-      "event": "https://archive.is/pTXxN",
+      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+      "event": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50886353",
+      "source": "https://news.ycombinator.com/item?id=50910525",
       "source_name": "Hacker News",
       "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Go Contributions in the LLM Era",
+      "event": "Go Contributions in the LLM Era",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50905666",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Gemini Decision 2",
+      "event": "https://artificialanalysis.ai/evaluations/artificial-analysi...",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50911482",
+      "source_name": "Hacker News",
+      "tags": [
+        "Gemini"
+      ]
     }
   ],
   "insights": []
