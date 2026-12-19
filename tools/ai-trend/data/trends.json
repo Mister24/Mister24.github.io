@@ -1,62 +1,55 @@
 {
-  "date": "2026-12-18",
-  "headline": "前端接入多模态大模型：图片压缩、Base ｜ Claude Conjectures ｜ Show HN: My DeepSeek ｜ Global post-election ｜ PerfectTed is making",
+  "date": "2026-12-19",
+  "headline": "Gemini Helium ｜ Lies, Damned Lies, a ｜ GPT‑Live‑1.2 with fu ｜ Ask HN: What is the  ｜ Staying in the loop:",
   "items": [
     {
       "track": "模型",
-      "title": "前端接入多模态大模型：图片压缩、Base64 与接口格式",
-      "event": "手机拍的照片动辄几 MB、四千多像素，直接丢给多模态模型又慢又费 token。本文讲清多模态接口的消息格式，用 Canvas 在前端把图片压到合适尺寸，再聊聊 HEIC、透明背景、旋转和多图这几个坑。",
-      "why": "该动态来自今日 AI 资讯聚合（掘金），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://juejin.cn/post/7720116681595650063",
-      "source_name": "掘金",
+      "title": "Gemini Helium",
+      "event": "Gemini Helium",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50953587",
+      "source_name": "Hacker News",
       "tags": [
-        "大模型",
-        "多模态"
+        "Gemini"
       ]
     },
     {
       "track": "模型",
-      "title": "Claude Conjectures",
-      "event": "Claude Conjectures",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "event": "Lies, Damned Lies, and AI Benchmarks",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50938868",
+      "source": "https://news.ycombinator.com/item?id=50948647",
       "source_name": "Hacker News",
-      "tags": [
-        "Claude"
-      ]
+      "tags": []
     },
     {
       "track": "AI Coding",
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "event": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "event": "GPT‑Live‑1.2 with full-duplex video",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50943885",
+      "source": "https://news.ycombinator.com/item?id=50953208",
       "source_name": "Hacker News",
       "tags": [
-        "DeepSeek"
-      ]
-    },
-    {
-      "track": "模型",
-      "title": "Global post-election report",
-      "event": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb …",
-      "why": "该动态来自今日 AI 资讯聚合（OpenAI），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://openai.com/index/global-post-election-report",
-      "source_name": "OpenAI",
-      "tags": [
         "GPT"
       ]
     },
     {
       "track": "模型",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "event": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and em…",
-      "why": "该动态来自今日 AI 资讯聚合（OpenAI），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://openai.com/business/customer-stories/perfectted",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "event": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingest",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50954030",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "Agent",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "event": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments …",
+      "why": "该动态来自今日 AI 资讯聚合（OpenAI），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://openai.com/index/human-oversight-of-ai-research",
       "source_name": "OpenAI",
-      "tags": [
-        "GPT"
-      ]
+      "tags": []
     }
   ],
   "insights": []
