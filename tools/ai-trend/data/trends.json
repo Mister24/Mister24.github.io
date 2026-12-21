@@ -1,54 +1,58 @@
 {
-  "date": "2026-12-20",
-  "headline": "MIT + NO CLAUDE Lice ｜ Don't Pay Claude API ｜ Manifold Open-Source ｜ SSHush – a policy-aw ｜ 医疗健康与生命科学领域 Agentic ",
+  "date": "2026-12-21",
+  "headline": "I got a live feed of ｜ AICon 2026 北京站落幕：近 9 ｜ e2e：利用你自己的 Claude Co ｜ 端侧AI“撞线前夜”已至 | 面壁姚远@ ｜ 华为盘古重写三大核心算子！昇腾上最高加速",
   "items": [
     {
       "track": "模型",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "event": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "event": "I got a live feed of everyone's Gemini chat titles",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50966598",
+      "source": "https://news.ycombinator.com/item?id=50980867",
       "source_name": "Hacker News",
-      "tags": []
+      "tags": [
+        "Gemini"
+      ]
+    },
+    {
+      "track": "Agent",
+      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "event": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
+      "tags": [
+        "Agent"
+      ]
     },
     {
       "track": "模型",
-      "title": "Don't Pay Claude API Rates",
-      "event": "Don't Pay Claude API Rates",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50971112",
-      "source_name": "Hacker News",
+      "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "event": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
       "tags": [
         "Claude"
       ]
     },
     {
       "track": "模型",
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "event": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50967788",
-      "source_name": "Hacker News",
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "event": "模型与硬件的协同边界，正在被重新定义",
+      "why": "该动态来自今日 AI 资讯聚合（量子位），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.qbitai.com/2026/12/518200.html",
+      "source_name": "量子位",
       "tags": []
     },
     {
-      "track": "Agent",
-      "title": "SSHush – a policy-aware SSH agent",
-      "event": "SSHush – a policy-aware SSH agent",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50970919",
-      "source_name": "Hacker News",
-      "tags": []
-    },
-    {
-      "track": "Agent",
-      "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
-      "event": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
-      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
-      "source_name": "InfoQ 中国",
+      "track": "模型",
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "event": "从算得更少转向硬件代价最小",
+      "why": "该动态来自今日 AI 资讯聚合（量子位），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.qbitai.com/2026/12/518186.html",
+      "source_name": "量子位",
       "tags": [
-        "Agent"
+        "开源"
       ]
     }
   ],

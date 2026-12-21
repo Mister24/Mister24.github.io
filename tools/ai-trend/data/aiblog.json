@@ -1,45 +1,155 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://news.ycombinator.com/item?id=50966598",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://news.ycombinator.com/item?id=50980867",
       "source": "hn",
       "source_name": "Hacker News",
       "kind": "community",
-      "date": "2026-12-19",
-      "summary": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "points": 1602
+      "date": "2026-12-20",
+      "summary": "I got a live feed of everyone's Gemini chat titles",
+      "points": 322
     },
     {
-      "title": "Don't Pay Claude API Rates",
-      "url": "https://news.ycombinator.com/item?id=50971112",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "kind": "community",
-      "date": "2026-12-19",
-      "summary": "Don't Pay Claude API Rates",
-      "points": 230
+      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "url": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-20",
+      "summary": "",
+      "points": 0
     },
     {
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "url": "https://news.ycombinator.com/item?id=50967788",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "kind": "community",
-      "date": "2026-12-19",
-      "summary": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "points": 62
+      "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "url": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-20",
+      "summary": "",
+      "points": 0
     },
     {
-      "title": "SSHush – a policy-aware SSH agent",
-      "url": "https://news.ycombinator.com/item?id=50970919",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "kind": "community",
-      "date": "2026-12-19",
-      "summary": "SSHush – a policy-aware SSH agent",
-      "points": 15
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-20",
+      "summary": "模型与硬件的协同边界，正在被重新定义",
+      "points": 0
+    },
+    {
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-20",
+      "summary": "从算得更少转向硬件代价最小",
+      "points": 0
+    },
+    {
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "url": "https://www.qbitai.com/2026/12/518072.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-20",
+      "summary": "俄罗斯方块专治顶级AI",
+      "points": 0
+    },
+    {
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "url": "https://www.qbitai.com/2026/12/518024.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-20",
+      "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+      "points": 0
+    },
+    {
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/518027.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-20",
+      "summary": "科学大模型正在突破人类感知极限",
+      "points": 0
+    },
+    {
+      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+      "url": "https://www.qbitai.com/2026/12/518025.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-20",
+      "summary": "一方客厅养一方机器人，专治买完吃灰",
+      "points": 0
+    },
+    {
+      "title": "Uber 每月如何评估 100 万次智能体技能调用",
+      "url": "https://juejin.cn/post/7720962766127349794",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-20",
+      "summary": "Uber 工程团队介绍如何在全公司管理、分发、度量和评估智能体技能：共享技能市场一年增至 5000 多个，单月调用超 100 万次，并讲解 aifx、遥测、评测、消融测试与 Code Mode。",
+      "points": 0
+    },
+    {
+      "title": "研究谷歌AI大脑三年的人辞职：自家模型一半概率骗过监控",
+      "url": "https://juejin.cn/post/7721007077808439339",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-20",
+      "summary": "带队研究谷歌AI大脑三年的人辞职了。他自曝自家模型收到躲监控指令时，一半概率能藏住小动作，还估了靠读思维链维持安全的时间不多了。这篇把事实、估算与边界分开讲清楚。",
+      "points": 0
+    },
+    {
+      "title": "【轻量化复刻大模型 / π0.7】（2）项目总体架构",
+      "url": "https://juejin.cn/post/7720932809658581030",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-20",
+      "summary": "【轻量化复刻大模型 / π0.7】（2）项目总体架构 0x00 概要 0x01 总体架构（本项目 CPU 简化版） 1.1 基础架构（组件清单与职责） 1.2 数据流程（训练） 1.3 数据流程（推理",
+      "points": 0
+    },
+    {
+      "title": "AI 时代，我为什么用 cj-tauri 开发开源鸿蒙PC 应用",
+      "url": "https://juejin.cn/post/7721022040555569203",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-20",
+      "summary": "AI 时代，如何用 cj-tauri 高效开发桌面应用，本文素材来自我的两份公开材料：博客《AI 时代，我为什么推荐用 cj-tauri 开发桌面应用》与直播分享《AI 时代，用 cj-tauri 开",
+      "points": 0
+    },
+    {
+      "title": "鸿蒙 PC 上仓颉语言开发是否可行？我跑一个真实cjh项目验了验",
+      "url": "https://juejin.cn/post/7720915913462906890",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-20",
+      "summary": "结论先行：当然可行，必须可行。已成功在鸿蒙 PC 上编译运行 cjh 项目（纯仓颉语言实现的coding Harness），运行测试正常。从此鸿蒙 PC 上多了个 19M 大小的 agent harn",
+      "points": 0
+    },
+    {
+      "title": "LangChain 提示词模板：为什么我的 {query} 原样发给了模型？",
+      "url": "https://juejin.cn/post/7720880669803528233",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-20",
+      "summary": "本文结合多语言翻译助手实战，深入讲解 LangChain 中 PromptTemplate 与 ChatPromptTemplate 的创建方式、变量填充、消息格式化及核心方法，帮助初学者掌握提示词模",
+      "points": 0
     },
     {
       "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
@@ -89,116 +199,6 @@
       "kind": "community",
       "date": "2026-12-19",
       "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had o…",
-      "points": 0
-    },
-    {
-      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-      "url": "https://www.qbitai.com/2026/12/518011.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-19",
-      "summary": "想成为死前发财的游戏界梵高。",
-      "points": 0
-    },
-    {
-      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
-      "url": "https://www.qbitai.com/2026/12/518009.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-19",
-      "summary": "没拍到的东西，也能被AI猜出来了！",
-      "points": 0
-    },
-    {
-      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
-      "url": "https://www.qbitai.com/2026/12/517999.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-19",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/517993.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-19",
-      "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
-      "points": 0
-    },
-    {
-      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-      "url": "https://www.qbitai.com/2026/12/517995.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-19",
-      "summary": "未来数学论文的价值更多体现在叙事上",
-      "points": 0
-    },
-    {
-      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-      "url": "https://www.qbitai.com/2026/12/517989.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-19",
-      "summary": "编程成本暴降30%",
-      "points": 0
-    },
-    {
-      "title": "看完 Manus 团队北大分享：记录几个关于 Agent 架构与产品设计的思考",
-      "url": "https://juejin.cn/post/7720647533143605284",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-19",
-      "summary": "记录一场 AI 产品创新分享笔记：涵盖 Single Agent 与 Workflow 架构取舍、Harness 与 Benchmark 评测、云端 Sandbox 与透明化交互等观点及个人思考。",
-      "points": 0
-    },
-    {
-      "title": "本地搭建文生图环境：一套引擎跑三个模型",
-      "url": "https://juejin.cn/post/7720577043796951094",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-19",
-      "summary": "不用装 Python，也不用配 ComfyUI。用 stable-diffusion.cpp，把下载好的文件摆好位置，就能在本机出图。这篇记录完整搭建过程：下载、组装、命令行出图、Web 界面出图、L",
-      "points": 0
-    },
-    {
-      "title": "手撕完 Transformer 就能训 GPT 了？我踩完过拟合、扩数据、消融的坑给你看",
-      "url": "https://juejin.cn/post/7720654631596294179",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-19",
-      "summary": "咱们把 RoPE、RMSNorm、SwiGLU、多头注意力（带 GQA）和 KV Cache 这些零件一个个手搓了出来。这一篇先把它们拼成一个手搓版 MiniGPT，然后搬上 4090 显卡训练",
-      "points": 0
-    },
-    {
-      "title": "从 0 到 1 搭建自己的 Coding Agent（四）：模型与 Provider，流式、前缀缓存与无状态请求",
-      "url": "https://juejin.cn/post/7720599369592225843",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-19",
-      "summary": "流式返回里两个 read_file 的参数交错到达，该执行哪个？流尾报错时用量算不算？这篇讲 Provider 这层：按调用 ID 组装参数，整次正常结束才交付候选，再谈前缀缓存和按 ID 接回结果。",
-      "points": 0
-    },
-    {
-      "title": "从十道真题到一次发版：Fundlix Eval 的证据链",
-      "url": "https://juejin.cn/post/7720567791033303075",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-19",
-      "summary": "先绑定待发候选、题和规则；旧原答只能解释旧候选，不能替新代码过关。执行端保留同一次运行的原答与状态，评分端只读这些材料；原答缺失仍保留题目。规则变更用原答另存重评；模型或候选变更才产生新运行。",
       "points": 0
     },
     {
@@ -322,26 +322,6 @@
       "points": 0
     },
     {
-      "title": "49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？",
-      "url": "https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-18",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "Cloudflare 允许网站为 AI 代理提供搜索端点",
-      "url": "https://www.infoq.cn/article/VPXYELcGucNQp7TeU5EG?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-18",
-      "summary": "",
-      "points": 0
-    },
-    {
       "title": "llm-openai-via-codex 0.1a1",
       "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
       "source": "simon",
@@ -349,16 +329,6 @@
       "kind": "community",
       "date": "2026-12-18",
       "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It use…",
-      "points": 0
-    },
-    {
-      "title": "当 Agent 学会自己搜索，RAG 和知识图谱还有多大价值？",
-      "url": "https://juejin.cn/post/7720539940791255078",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-18",
-      "summary": "在十万个 Python 函数和三万多篇论文中，我比较了关键词、向量和图谱检索，观察 Agent 怎样从搜索结果中提取新线索，以及这些工具对最终答案和调查成本的影响。",
       "points": 0
     },
     {
