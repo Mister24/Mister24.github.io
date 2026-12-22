@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-22",
+  "headline": "GPT‑Ada helps physic ｜ Upload your agent lo ｜ 4k malicious agent s ｜ IACR Board Statement ｜ Introducing OpenAI V",
+  "items": [
+    {
+      "track": "模型",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "event": "Related: https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50990663",
+      "source_name": "Hacker News",
+      "tags": [
+        "GPT"
+      ]
+    },
+    {
+      "track": "Agent",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "event": "Upload your agent logs to accelerate open-source LLM research",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50996047",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "Agent",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "event": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50992330",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "event": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50998800",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Introducing OpenAI Voyager",
+      "event": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabili…",
+      "why": "该动态来自今日 AI 资讯聚合（OpenAI），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://openai.com/index/voyager",
+      "source_name": "OpenAI",
+      "tags": []
+    }
+  ],
+  "insights": []
+}

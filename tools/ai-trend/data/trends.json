@@ -1,59 +1,53 @@
 {
-  "date": "2026-12-21",
-  "headline": "I got a live feed of ｜ AICon 2026 北京站落幕：近 9 ｜ e2e：利用你自己的 Claude Co ｜ 端侧AI“撞线前夜”已至 | 面壁姚远@ ｜ 华为盘古重写三大核心算子！昇腾上最高加速",
+  "date": "2026-12-22",
+  "headline": "GPT‑Ada helps physic ｜ Upload your agent lo ｜ 4k malicious agent s ｜ IACR Board Statement ｜ Introducing OpenAI V",
   "items": [
     {
       "track": "模型",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "event": "I got a live feed of everyone's Gemini chat titles",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "event": "Related: https://www.math.columbia.edu/~woit/wordpress/?p=16057",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=50980867",
+      "source": "https://news.ycombinator.com/item?id=50990663",
       "source_name": "Hacker News",
       "tags": [
-        "Gemini"
+        "GPT"
       ]
     },
     {
       "track": "Agent",
-      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
-      "event": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
-      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
-      "source_name": "InfoQ 中国",
-      "tags": [
-        "Agent"
-      ]
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "event": "Upload your agent logs to accelerate open-source LLM research",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50996047",
+      "source_name": "Hacker News",
+      "tags": []
     },
     {
-      "track": "模型",
-      "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
-      "event": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
-      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article",
-      "source_name": "InfoQ 中国",
-      "tags": [
-        "Claude"
-      ]
-    },
-    {
-      "track": "模型",
-      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
-      "event": "模型与硬件的协同边界，正在被重新定义",
-      "why": "该动态来自今日 AI 资讯聚合（量子位），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.qbitai.com/2026/12/518200.html",
-      "source_name": "量子位",
+      "track": "Agent",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "event": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50992330",
+      "source_name": "Hacker News",
       "tags": []
     },
     {
       "track": "模型",
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "event": "从算得更少转向硬件代价最小",
-      "why": "该动态来自今日 AI 资讯聚合（量子位），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.qbitai.com/2026/12/518186.html",
-      "source_name": "量子位",
-      "tags": [
-        "开源"
-      ]
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "event": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=50998800",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Introducing OpenAI Voyager",
+      "event": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabili…",
+      "why": "该动态来自今日 AI 资讯聚合（OpenAI），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://openai.com/index/voyager",
+      "source_name": "OpenAI",
+      "tags": []
     }
   ],
   "insights": []
