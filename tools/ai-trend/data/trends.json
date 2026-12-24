@@ -1,53 +1,57 @@
 {
-  "date": "2026-12-23",
-  "headline": "我做了一个\"给 AI 看的截图标注工具\" ｜ Mistral Discovery: F ｜ I do not consent to  ｜ Google got Gemini ba ｜ Making AI represent ",
+  "date": "2026-12-24",
+  "headline": "「智能体时代，AI 人才粮仓怎么建？」极 ｜ 我用 GPT Astra 6.3 为母校 ｜ Show HN: Tracking HN ｜ Show HN: Inferrax –  ｜ Firecracker vs. GVis",
   "items": [
     {
-      "track": "模型",
-      "title": "我做了一个\"给 AI 看的截图标注工具\"：圈一下、写一句，复制走",
-      "event": "给 AI 看的截图标注工具。按一个热键，拖一下，写一句，复制走。 给 AI 提界面修改需求时，光有截图往往不够——AI 不知道你圈的是哪里、想改成什么样。SnapNote 把「一个圈 + 一句话」组",
-      "why": "该动态来自今日 AI 资讯聚合（掘金），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://juejin.cn/post/7722030568137359370",
-      "source_name": "掘金",
-      "tags": []
-    },
-    {
-      "track": "模型",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "event": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=51008586",
-      "source_name": "Hacker News",
-      "tags": []
-    },
-    {
-      "track": "模型",
-      "title": "I do not consent to be governed by AI corporations",
-      "event": "I do not consent to be governed by AI corporations",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=51011848",
-      "source_name": "Hacker News",
-      "tags": []
-    },
-    {
-      "track": "模型",
-      "title": "Google got Gemini back to the frontier",
-      "event": "Google got Gemini back to the frontier",
-      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=51012173",
-      "source_name": "Hacker News",
+      "track": "Agent",
+      "title": "「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华",
+      "event": "「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/Vl5qzju3IdoC4xpRuKpG?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
       "tags": [
-        "Gemini"
+        "智能体"
+      ]
+    },
+    {
+      "track": "Agent",
+      "title": "我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏",
+      "event": "本文以我为母校南昌大学共青学院制作的数字校园为例，演示如何把 GPT Astra 6.3、可视化工作流和素材组件 Skill 接入同一个 React 项目，完成从校园资料整理、三维建模到浏览器实时交互",
+      "why": "该动态来自今日 AI 资讯聚合（掘金），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://juejin.cn/post/7722404239180300338",
+      "source_name": "掘金",
+      "tags": [
+        "GPT"
       ]
     },
     {
       "track": "模型",
-      "title": "Making AI represent knowledge more accurately using less space",
-      "event": "Making AI represent knowledge more accurately using less space",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "event": "Show HN: Tracking HN sentiment on AI labs and their models",
       "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://news.ycombinator.com/item?id=51013783",
+      "source": "https://news.ycombinator.com/item?id=51026332",
       "source_name": "Hacker News",
       "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "event": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51022963",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "Agent",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "event": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51028083",
+      "source_name": "Hacker News",
+      "tags": [
+        "Agent"
+      ]
     }
   ],
   "insights": []
