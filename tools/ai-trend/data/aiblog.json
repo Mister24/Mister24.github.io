@@ -1,65 +1,215 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "items": [
     {
-      "title": "「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华",
-      "url": "https://www.infoq.cn/article/Vl5qzju3IdoC4xpRuKpG?utm_source=rss&utm_medium=article",
+      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
       "source": "infoq",
       "source_name": "InfoQ 中国",
       "kind": "cn",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "summary": "",
       "points": 0
     },
     {
-      "title": "我用 GPT Astra 6.3 为母校做了一个数字校园 3D 可视化大屏",
-      "url": "https://juejin.cn/post/7722404239180300338",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-24",
-      "summary": "本文以我为母校南昌大学共青学院制作的数字校园为例，演示如何把 GPT Astra 6.3、可视化工作流和素材组件 Skill 接入同一个 React 项目，完成从校园资料整理、三维建模到浏览器实时交互",
+      "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+      "url": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-25",
+      "summary": "",
       "points": 0
     },
     {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://news.ycombinator.com/item?id=51026332",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "kind": "community",
-      "date": "2026-12-23",
-      "summary": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "points": 329
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-25",
+      "summary": "",
+      "points": 0
     },
     {
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://news.ycombinator.com/item?id=51022963",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "kind": "community",
-      "date": "2026-12-23",
-      "summary": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "points": 294
+      "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+      "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-25",
+      "summary": "",
+      "points": 0
     },
     {
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://news.ycombinator.com/item?id=51028083",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "kind": "community",
-      "date": "2026-12-23",
-      "summary": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "points": 105
+      "title": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
+      "url": "https://www.infoq.cn/article/B9FTVPXcJbuBuEb82d2Z?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-25",
+      "summary": "",
+      "points": 0
     },
     {
-      "title": "Inference engineering for decision models",
-      "url": "https://news.ycombinator.com/item?id=51025904",
+      "title": "亚麻人用 AI 改写的工作日常：走进亚马逊云科技的真实工作现场",
+      "url": "https://www.infoq.cn/video/9G1vEwxKNxxCZDXKQyop?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-25",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-25",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-25",
+      "summary": "Adam之父也差点丢饭碗",
+      "points": 0
+    },
+    {
+      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "url": "https://www.qbitai.com/2026/12/519467.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-25",
+      "summary": "脏数据清洗、网页开发一句话搞定",
+      "points": 0
+    },
+    {
+      "title": "罕见，马斯克刚收购了一家德国公司",
+      "url": "https://www.qbitai.com/2026/12/519455.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-25",
+      "summary": "“需要制造制造机器的机器”",
+      "points": 0
+    },
+    {
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "url": "https://www.qbitai.com/2026/12/519436.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-25",
+      "summary": "模型、MCP、Agent三大网关合一",
+      "points": 0
+    },
+    {
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-25",
+      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "points": 0
+    },
+    {
+      "title": "【年度特别活动】AI 记录了我的 2026",
+      "url": "https://juejin.cn/post/7723059665290739731",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-25",
+      "summary": "2026 年快结束了。回头看看这一年，AI 一次又一次带给我们惊喜，如果让 AI 来总结你的 2026，它会交出一份怎样的答卷？",
+      "points": 0
+    },
+    {
+      "title": "我把今年的 580 次 Git 提交盖成了 11 栋楼，然后全给炸了 💣",
+      "url": "https://juejin.cn/post/7723092089441845257",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-25",
+      "summary": "我把今年的 580 次 Git 提交盖成了 11 栋楼，然后全给炸了 💣 12 月 23 号，光是我这台电脑上能统计到的 AI 用量，就有 3.47 亿 Token。 顺手翻了下当天的 Git 记录。",
+      "points": 0
+    },
+    {
+      "title": "单机 8×H20-3e 部署 DeepSeek-V4.1-Flash-1214：GPUStack + vLLM 0.35.0 启动实录",
+      "url": "https://juejin.cn/post/7723052722010964008",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-25",
+      "summary": "作者：xtf 本文记录在单机 8×H20-3e 141GB 上，使用 GPUStack v2.3.1 与 vLLM 0.35.0 部署 DeepSeek-V4.1-Flash-1214 的过程。内容包",
+      "points": 0
+    },
+    {
+      "title": "9 月底开源拿了 1.2 万 Star：这个技能让 Claude 自己拍片还交源码",
+      "url": "https://juejin.cn/post/7723060528097509402",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-25",
+      "summary": "实测开源技能 Cinetic：装进 Claude Code 后给一句话需求，它自己写分镜、画动画、配音乐、审片，交付 MP4 和可重渲的 Python 源码。附两支实拍成片抽帧和踩坑记录。",
+      "points": 0
+    },
+    {
+      "title": "Top-p 只留下 3 个候选，为什么还要给 151,936 项排序？",
+      "url": "https://juejin.cn/post/7723033911995875391",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-25",
+      "summary": "基于 Qwen 真实 logits 的 CPU 对照，解析 Top-p 全词表排序、概率分母、自适应候选和回退条件。",
+      "points": 0
+    },
+    {
+      "title": "链抽象不是名词，用 Viem + 合约还原 DeFi App 完整交互流程",
+      "url": "https://juejin.cn/post/7722833550844968994",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-25",
+      "summary": "引言 一、 协议架构全景：三大核心智能合约拆解 在 EVM 生态中，支撑 Defi App 核心业务的协议层可以解耦为三个高度内聚的智能合约模块（基于 Solidity 0.8.28 与 OpenZe",
+      "points": 0
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://news.ycombinator.com/item?id=51036170",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-24",
+      "summary": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "points": 1229
+    },
+    {
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-24",
+      "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers …",
+      "points": 0
+    },
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://news.ycombinator.com/item?id=51027595",
       "source": "hn",
       "source_name": "Hacker News",
       "kind": "community",
       "date": "2026-12-23",
-      "summary": "Inference engineering for decision models",
-      "points": 98
+      "summary": "Open-source AI backers are organizing for a Washington fight",
+      "points": 1665
     },
     {
       "title": "Animating worlds",
@@ -69,6 +219,16 @@
       "kind": "official",
       "date": "2026-12-23",
       "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "points": 0
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "openai",
+      "source_name": "OpenAI",
+      "kind": "official",
+      "date": "2026-12-23",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implicatio…",
       "points": 0
     },
     {
@@ -102,56 +262,6 @@
       "points": 0
     },
     {
-      "title": "AI人才培养实效，听企业说｜头部智能终端企业AI人才体系化升级实践",
-      "url": "https://www.infoq.cn/article/RFf8Qkhugpsuzxi8YgSM?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-23",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "智能体时代企业如何培养“超级员工”？极客时间解码AI人才培养的底层逻辑",
-      "url": "https://www.infoq.cn/article/VKOJjW5JKtmx4RptZkeV?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-23",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "Agent 跑通第 1 次只要 40 分钟，跑对第 100 次靠什么？",
-      "url": "https://www.infoq.cn/article/77M7GGdtXu717JMItGma?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-23",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
-      "url": "https://www.infoq.cn/article/ZMC9DQwdQB1DzvHre7oL?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-23",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "近九成企业已在用 AI，规模化的为什么仍是少数？｜2026 AI 落地复盘",
-      "url": "https://www.infoq.cn/article/0SpjRgmmKuNKhDKIINKG?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-23",
-      "summary": "",
-      "points": 0
-    },
-    {
       "title": "Quoting Boris Cherny",
       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
       "source": "simon",
@@ -159,116 +269,6 @@
       "kind": "community",
       "date": "2026-12-23",
       "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at A…",
-      "points": 0
-    },
-    {
-      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
-      "url": "https://www.qbitai.com/2026/12/519073.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-23",
-      "summary": "从数据基座到统一训练，让具身模型更快跑起来",
-      "points": 0
-    },
-    {
-      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-      "url": "https://www.qbitai.com/2026/12/519067.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-23",
-      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
-      "points": 0
-    },
-    {
-      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
-      "url": "https://www.qbitai.com/2026/12/519046.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-23",
-      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-      "points": 0
-    },
-    {
-      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
-      "url": "https://www.qbitai.com/2026/12/519021.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-23",
-      "summary": "李开复2027最新AI认知分享。",
-      "points": 0
-    },
-    {
-      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-      "url": "https://www.qbitai.com/2026/12/518985.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-23",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
-      "url": "https://www.qbitai.com/2026/12/518952.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-23",
-      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
-      "points": 0
-    },
-    {
-      "title": "Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 肯让它们为你干活",
-      "url": "https://juejin.cn/post/7722632142378778659",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-23",
-      "summary": "Simon Willison 试用 Claude Sonnet 5.6 和 Opus 5.6：价格与前代相同，能力明显提升，并获假期 2 倍用量与一次免费重置。",
-      "points": 0
-    },
-    {
-      "title": "2026 年度大事件复盘",
-      "url": "https://juejin.cn/post/7722381974254452787",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-23",
-      "summary": "有些事情发生好像过去了很久，当他确实是在今年发生的。 22 件大事核实全表 # 图中日期 事件 核实结论 一句话 1 1 月 OpenClaw 诞生 ✅ 属实 开源个人 AI 助手，自建后连接聊天应用",
-      "points": 0
-    },
-    {
-      "title": "为 AI 智能体带来实时安全监督",
-      "url": "https://juejin.cn/post/7722361902844182528",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-23",
-      "summary": "Google DeepMind 介绍内置安全监督智能体：在自主智能体执行动作前检查，结合确定性规则、大模型评审和持续状态跟踪来防范提示注入。",
-      "points": 0
-    },
-    {
-      "title": "认识新的 Gemini 智能体，为你抢先一步",
-      "url": "https://juejin.cn/post/7722371130855948323",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-23",
-      "summary": "Google 介绍新的 Gemini 智能体：在一个连续对话里主动整理收件箱和日程，在后台处理日常杂事，并每天早上给出个性化概览。",
-      "points": 0
-    },
-    {
-      "title": "为什么 AI 记忆应保留智能体历史，不要把它摘要掉",
-      "url": "https://juejin.cn/post/7722318003694796835",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-23",
-      "summary": "Memgraph 讨论 AI 记忆为什么应保留智能体会话历史：保留原始历史，用记忆文件与结构化事实做索引，只检索要紧部分，必要时回到证据。",
       "points": 0
     },
     {
@@ -332,16 +332,6 @@
       "points": 0
     },
     {
-      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
-      "source": "aws",
-      "source_name": "AWS ML Blog",
-      "kind": "official",
-      "date": "2026-12-22",
-      "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFo…",
-      "points": 0
-    },
-    {
       "title": "llm-anthropic 0.32",
       "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
       "source": "simon",
@@ -359,16 +349,6 @@
       "kind": "official",
       "date": "2026-12-21",
       "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabili…",
-      "points": 0
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "source": "openai",
-      "source_name": "OpenAI",
-      "kind": "official",
-      "date": "2026-12-21",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer t…",
       "points": 0
     },
     {

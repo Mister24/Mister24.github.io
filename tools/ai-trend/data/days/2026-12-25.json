@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-25",
+  "headline": "当 AI 开始按结果交付：收费逻辑、岗位 ｜ AIVA“AI定义汽车”技术解码，具身智 ｜ 腾讯云联合MiniMax完成20余项沙箱 ｜ 帮 Kimi 省下 72% 硬件预算，一 ｜ 不止分布式：网易传媒 OceanBase",
+  "items": [
+    {
+      "track": "模型",
+      "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "event": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
+      "tags": []
+    },
+    {
+      "track": "具身智能",
+      "title": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+      "event": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「具身智能」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
+      "tags": [
+        "具身"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "event": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
+      "tags": [
+        "大模型"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+      "event": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
+      "tags": [
+        "GPT"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
+      "event": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/B9FTVPXcJbuBuEb82d2Z?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
+      "tags": [
+        "检索",
+        "向量"
+      ]
+    }
+  ],
+  "insights": []
+}
