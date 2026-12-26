@@ -1,6 +1,186 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
+    {
+      "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
+      "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-26",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-26",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-26",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-26",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "url": "https://www.qbitai.com/2026/12/519664.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-26",
+      "summary": "从精准归因到能力演进",
+      "points": 0
+    },
+    {
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-26",
+      "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "points": 0
+    },
+    {
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-26",
+      "summary": "支持以文搜图、以图搜图及局部区域搜索。",
+      "points": 0
+    },
+    {
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-26",
+      "summary": "Claude此前就被质疑故意搞砸AI研究",
+      "points": 0
+    },
+    {
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-26",
+      "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+      "points": 0
+    },
+    {
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/519504.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-26",
+      "summary": "产业AI走向去中心化",
+      "points": 0
+    },
+    {
+      "title": "把 AI 废话检测器塞进 709KB 字体？零 JS 画红线、靠字宽差跑 3 万维 SVM，拆解 Slop Sans",
+      "url": "https://juejin.cn/post/7723379621941919771",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-26",
+      "summary": "不用一行前端脚本，把实时短语状态机与3万维SVM分类器塞进709KB网页字体，靠渲染像素宽度差借底层C++排版引擎算点积，1%低误报下反杀90亿教师大模型！",
+      "points": 0
+    },
+    {
+      "title": "01-从 ChatModel 到 ChatClient：一套代码自由切换 OpenAI / DeepSeek / Ollama / 通义千问",
+      "url": "https://juejin.cn/post/7723236085778055210",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-26",
+      "summary": "一套业务代码如何切换 OpenAI、DeepSeek、Ollama、通义千问等模型？本文对比 ChatModel 与 ChatClient 的调用方式，讲清配置、选项、兼容端点和 Token 限额，",
+      "points": 0
+    },
+    {
+      "title": "从 0 到 1 搭建自己的 Coding Agent（七）：Agentic Loop：让模型自己决定、设上限、流式输出",
+      "url": "https://juejin.cn/post/7723390070061170738",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-26",
+      "summary": "模型不再调工具，循环就停？真跑起来还不够。这一篇补上另外几个出口：额度用完、按下 Esc、回复被截断，每种结束都有名字，留下的历史能直接接着跑。附标准库 demo 和 33 项单测。",
+      "points": 0
+    },
+    {
+      "title": "终端报 529 overloaded_error 或 Prompt is too long？一份 Claude Code 报错速查",
+      "url": "https://juejin.cn/post/7723179430919176227",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-26",
+      "summary": "整理 Claude Code 常见 529 过载、429 限流、Prompt is too long 与 OAuth 重登循环的排查思路，附读取限制配置、时间戳备份命令与验证方法。",
+      "points": 0
+    },
+    {
+      "title": "多节点 Jenkins 与构建溯源：谈谈 JOps for Jenkins 的架构设计",
+      "url": "https://juejin.cn/post/7723164590315225114",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-26",
+      "summary": "从多引擎 WebGL 插件打包出发，拆解程序、Jenkins 与编程 Agent 的职责边界、queueId 构建溯源与制品哈希核验。首发于 perrinyong.com。",
+      "points": 0
+    },
+    {
+      "title": "HTTP 200，工具却失败了：MCP 调用状态应该怎么设计？",
+      "url": "https://juejin.cn/post/7723182502992117786",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-26",
+      "summary": "HTTP 200，工具却失败了：MCP 调用状态应该怎么设计？ 向 MCP Observability Platform 的调用接口发送下面这个请求，demo Server 会执行一个主动抛异常的工具",
+      "points": 0
+    },
+    {
+      "title": "Inference Cooperative",
+      "url": "https://news.ycombinator.com/item?id=51050669",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-25",
+      "summary": "Inference Cooperative",
+      "points": 378
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-25",
+      "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Secti",
+      "points": 317
+    },
     {
       "title": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
       "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q?utm_source=rss&utm_medium=article",
@@ -19,6 +199,16 @@
       "kind": "cn",
       "date": "2026-12-25",
       "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "source": "simon",
+      "source_name": "Simon Willison",
+      "kind": "community",
+      "date": "2026-12-25",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing class…",
       "points": 0
     },
     {
@@ -209,7 +399,7 @@
       "kind": "community",
       "date": "2026-12-23",
       "summary": "Open-source AI backers are organizing for a Washington fight",
-      "points": 1665
+      "points": 1945
     },
     {
       "title": "Animating worlds",
@@ -302,16 +492,6 @@
       "points": 0
     },
     {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "kind": "official",
-      "date": "2026-12-22",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "points": 0
-    },
-    {
       "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
       "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
       "source": "aws",
@@ -339,6 +519,16 @@
       "kind": "community",
       "date": "2026-12-22",
       "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , cl…",
+      "points": 0
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "kind": "official",
+      "date": "2026-12-22",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "points": 0
     },
     {
@@ -492,26 +682,6 @@
       "points": 0
     },
     {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "kind": "official",
-      "date": "2026-12-16",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "kind": "official",
-      "date": "2026-12-16",
-      "summary": "",
-      "points": 0
-    },
-    {
       "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
       "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
       "source": "pytorch",
@@ -529,6 +699,26 @@
       "kind": "official",
       "date": "2026-12-16",
       "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "points": 0
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "kind": "official",
+      "date": "2026-12-16",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "kind": "official",
+      "date": "2026-12-16",
+      "summary": "",
       "points": 0
     },
     {
