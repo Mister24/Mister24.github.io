@@ -1,55 +1,62 @@
 {
-  "date": "2026-12-26",
-  "headline": "复杂任务执行比肩前沿模型，Token 时 ｜ AI 搜索的基础设施之争，元宝搜索做到了 ｜ 复杂业务 Agent 的持续进化：快手电 ｜ GitHub 推出用于跨设备 AI 代理 ｜ 让RSI告别盲目试错，openJiuwe",
+  "date": "2026-12-27",
+  "headline": "Ask HN: How Would AI ｜ Compute on Demand –  ｜ Cloudsmith 发布面向智能体技能 ｜ AI Agent 查订单为何要看完整客户 ｜ 暴论！Claude Code之父：多Ag",
   "items": [
     {
       "track": "模型",
-      "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
-      "event": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
-      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
-      "source_name": "InfoQ 中国",
-      "tags": [
-        "开源"
-      ]
-    },
-    {
-      "track": "模型",
-      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
-      "event": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
-      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
-      "source_name": "InfoQ 中国",
+      "title": "Ask HN: How Would AI Smell?",
+      "event": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Wou",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51069669",
+      "source_name": "Hacker News",
       "tags": []
     },
     {
       "track": "Agent",
-      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
-      "event": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
-      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
-      "source_name": "InfoQ 中国",
+      "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+      "event": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51069464",
+      "source_name": "Hacker News",
       "tags": [
-        "Agent"
+        "MCP"
       ]
     },
     {
-      "track": "模型",
-      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-      "event": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+      "track": "Agent",
+      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "event": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
       "source_name": "InfoQ 中国",
-      "tags": []
+      "tags": [
+        "智能体"
+      ]
     },
     {
-      "track": "模型",
-      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
-      "event": "从精准归因到能力演进",
-      "why": "该动态来自今日 AI 资讯聚合（量子位），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
-      "source": "https://www.qbitai.com/2026/12/519664.html",
+      "track": "Agent",
+      "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "event": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
+      "tags": [
+        "Agent",
+        "MCP"
+      ]
+    },
+    {
+      "track": "Agent",
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "event": "终极目标是亲手下架Claude Code",
+      "why": "该动态来自今日 AI 资讯聚合（量子位），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.qbitai.com/2026/12/519770.html",
       "source_name": "量子位",
-      "tags": []
+      "tags": [
+        "Agent",
+        "RAG",
+        "Claude"
+      ]
     }
   ],
   "insights": []
