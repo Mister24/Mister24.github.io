@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-28",
+  "headline": "Anthropic engineer c ｜ AI in 2050: Three ob ｜ Running neural nets  ｜ AI 时代技术团队独有的人类优势 ｜ Jaeger 推出链路追踪 AI 辅助排",
+  "items": [
+    {
+      "track": "模型",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "event": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51080837",
+      "source_name": "Hacker News",
+      "tags": [
+        "Claude"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "event": "AI in 2050: Three obsessions and a utopia",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51079804",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "event": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51079811",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "AI 时代技术团队独有的人类优势",
+      "event": "AI 时代技术团队独有的人类优势",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+      "event": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
+      "tags": []
+    }
+  ],
+  "insights": []
+}

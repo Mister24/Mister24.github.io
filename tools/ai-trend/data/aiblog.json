@@ -1,29 +1,229 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "items": [
     {
-      "title": "Ask HN: How Would AI Smell?",
-      "url": "https://news.ycombinator.com/item?id=51069669",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://news.ycombinator.com/item?id=51080837",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-28",
+      "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "points": 1454
+    },
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://news.ycombinator.com/item?id=51079804",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-28",
+      "summary": "AI in 2050: Three obsessions and a utopia",
+      "points": 135
+    },
+    {
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://news.ycombinator.com/item?id=51079811",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-28",
+      "summary": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "points": 86
+    },
+    {
+      "title": "AI 时代技术团队独有的人类优势",
+      "url": "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-28",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+      "url": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-28",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+      "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-28",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+      "url": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-28",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "url": "https://www.qbitai.com/2026/12/519945.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-28",
+      "summary": "巨头集体拉闸",
+      "points": 0
+    },
+    {
+      "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "url": "https://www.qbitai.com/2026/12/519915.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-28",
+      "summary": "成本节省率最高达66.5%",
+      "points": 0
+    },
+    {
+      "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "url": "https://www.qbitai.com/2026/12/519897.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-28",
+      "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+      "points": 0
+    },
+    {
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "url": "https://www.qbitai.com/2026/12/519893.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-28",
+      "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+      "points": 0
+    },
+    {
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-28",
+      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+      "points": 0
+    },
+    {
+      "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+      "url": "https://www.qbitai.com/2026/12/519877.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-28",
+      "summary": "6天时间，从弱BSD干到强BSD",
+      "points": 0
+    },
+    {
+      "title": "3 亿 Token，搓出一个能通关的 3D 网页游戏：我们是怎么让 AI Agent 写完《归灯录 · 南阳武侯祠》的",
+      "url": "https://juejin.cn/post/7724193024435306536",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-28",
+      "summary": "3 亿 Token，12000+ 行代码，从第一到后一行全部由 AI Agent 完成：个浏览器打开就能玩、有主线有 Boss 有隐藏结局的 3D 动作解谜游，附技术栈与工程化复盘。",
+      "points": 0
+    },
+    {
+      "title": "别再让 Agent 大海捞针：AnySearch 代码垂域搜索范围限定实测（三子域 + 二跳读取 + MCP 实战）",
+      "url": "https://juejin.cn/post/7724179305325707274",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-28",
+      "summary": "本文记录了一次完整实测：21 次真实 API 调用 + 一次 MCP Agent 全自动调研工作流，原始响应都留了档、可复现。我平时把大量日常检索交给 Agent 处理，这里把这次实测的过程和结论整理",
+      "points": 0
+    },
+    {
+      "title": "耗时一年，我的AI编程实战指南开源了！",
+      "url": "https://juejin.cn/post/7724174976529809448",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-28",
+      "summary": "这一年，我把用 Claude Code、Codex 和 DeepSeek Harness 做项目的经验整理成了一份 AI 编程实战指南。网站上可以查命令、找提示词，也能跟着真实项目动手练。",
+      "points": 0
+    },
+    {
+      "title": "同一份 13 个文档做问答，4 个版本：LangChain 154 行、LlamaIndex 165 行、Qwen-Agent 180 行、组合 288 行",
+      "url": "https://juejin.cn/post/7723987073486372864",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-28",
+      "summary": "同一份 13 个文档做问答，4 个版本：LangChain 154 行、LlamaIndex 165 行、Qwen-Agent 180 行、组合 288 行。索引 15 块 vs 77 节点。",
+      "points": 0
+    },
+    {
+      "title": "GPT-6.3 Astra 是不是变傻了？我发现了一个有意思的开源项目。",
+      "url": "https://juejin.cn/post/7723987073486077952",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-28",
+      "summary": "最近用 GPT-6.3 Astra，我怎么感觉它变傻了。。。 之前我在公众号分享过几个用 Astra 做的 Case。 评论区也有老弟说，自己照着做，复现不出来。 我去网上搜了下，在 Codex 的",
+      "points": 0
+    },
+    {
+      "title": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
+      "url": "https://juejin.cn/post/7724151885204619279",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-28",
+      "summary": "作者：宋鹏，网易传媒数据库负责人 前言 迁移前，网易传媒自建的二十多套数据库集群、六百多个实例容器，分散在三套独立的技术体系中。 通过引入 OceanBase 统一承载分布式、集中式与向量检索三种数据",
+      "points": 0
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://news.ycombinator.com/item?id=51073598",
       "source": "hn",
       "source_name": "Hacker News",
       "kind": "community",
       "date": "2026-12-27",
-      "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Wou",
-      "points": 37
+      "summary": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "points": 406
     },
     {
-      "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
-      "url": "https://news.ycombinator.com/item?id=51069464",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://news.ycombinator.com/item?id=51079241",
       "source": "hn",
       "source_name": "Hacker News",
       "kind": "community",
       "date": "2026-12-27",
-      "summary": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
-      "points": 8
+      "summary": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "points": 400
     },
     {
-      "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
-      "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "deepmind",
+      "source_name": "Google DeepMind",
+      "kind": "official",
+      "date": "2026-12-27",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
+      "url": "https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq?utm_source=rss&utm_medium=article",
       "source": "infoq",
       "source_name": "InfoQ 中国",
       "kind": "cn",
@@ -32,183 +232,13 @@
       "points": 0
     },
     {
-      "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
-      "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+      "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
+      "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
       "source": "infoq",
       "source_name": "InfoQ 中国",
       "kind": "cn",
       "date": "2026-12-27",
       "summary": "",
-      "points": 0
-    },
-    {
-      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-      "url": "https://www.qbitai.com/2026/12/519770.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-27",
-      "summary": "终极目标是亲手下架Claude Code",
-      "points": 0
-    },
-    {
-      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
-      "url": "https://www.qbitai.com/2026/12/519757.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-27",
-      "summary": "张量的欧几里得几何",
-      "points": 0
-    },
-    {
-      "title": "别把“经验上限”写死进规则库：工业智能体知识分层、格式契约与渐进式索引实战",
-      "url": "https://juejin.cn/post/7723417698964897834",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-27",
-      "summary": "破解传统RAG半年变垃圾场与改规则必改Skill难题：详解三级知识水位线、OKF双层格式与七要素槽、一文多抽分类Wiki、三维AI免手审质检，以及SAG2四级渐进式披露索引实战。",
-      "points": 0
-    },
-    {
-      "title": "它的答案先报覆盖范围，再报不能数的两项",
-      "url": "https://juejin.cn/post/7723431735726243890",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-27",
-      "summary": "12-24 晚上，我把一份三千多字符的判词切成八段发给一个 AI。它没有直接答题，先回了一段「这次到了什么、没到什么」，然后才答它能答的部分。这段前置声明比我见过的多数完整答案都有用，值得拆开看。 一",
-      "points": 0
-    },
-    {
-      "title": "训练模型不是把资料丢进去等奇迹",
-      "url": "https://juejin.cn/post/7723498154347347994",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-27",
-      "summary": "工作里常听到一句话：「我这儿有份数据，你帮我训个模型。」听上去很像把菜丢进锅里，开火等熟就行。 但训练到底在干嘛、数据要先过什么坎、epoch 和学习率这些词又说的是啥，很多人其实没概念。 下面就拿一",
-      "points": 0
-    },
-    {
-      "title": "一周 1116 个 Show HN，只有 13 篇过 100 分：你用 AI 造的东西为什么没人打开，附 7 条自查",
-      "url": "https://juejin.cn/post/7723429937798217755",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-27",
-      "summary": "一周 1116 篇 Show HN 只有 13 篇过 100 分。HN 1195 分热帖的原话、评论区的三派、7 条发布前自查，附一个 5 天 1000 下载的反例。",
-      "points": 0
-    },
-    {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://news.ycombinator.com/item?id=51062875",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "kind": "community",
-      "date": "2026-12-26",
-      "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "points": 875
-    },
-    {
-      "title": "复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash",
-      "url": "https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-26",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
-      "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-26",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
-      "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-26",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-26",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-      "url": "https://www.qbitai.com/2026/12/519737.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-26",
-      "summary": "一场AI之外的创业潮，已悄然展开",
-      "points": 0
-    },
-    {
-      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
-      "url": "https://www.qbitai.com/2026/12/519715.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-26",
-      "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
-      "points": 0
-    },
-    {
-      "title": "OpenAI要办学校了，年薪270万招六边形校长",
-      "url": "https://www.qbitai.com/2026/12/519708.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-26",
-      "summary": "OpenAI要办学校了。",
-      "points": 0
-    },
-    {
-      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
-      "url": "https://www.qbitai.com/2026/12/519693.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-26",
-      "summary": "AI的数据供给，也要拼工业化",
-      "points": 0
-    },
-    {
-      "title": "用 tldraw + Hono + 乐观锁状态机设计开源 AI 创作画布：Berryon 架构实践",
-      "url": "https://juejin.cn/post/7723236085778513962",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-26",
-      "summary": "先展示 4 个真实双画布与 Flow Agent 运行实例，再深入拆解 Berryon 的双运行形态架构、tldraw 空间 Agent 资源引用解耦闭环与 6 态乐观锁异步状态机。",
-      "points": 0
-    },
-    {
-      "title": "在 Gemini 平台上用 Harbor 评估沙箱智能体",
-      "url": "https://juejin.cn/post/7723231933267312655",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-26",
-      "summary": "假设你让一个智能体根据 CSV 文件和公司政策规则，审核一份多币种的差旅报销单。它读完文件，运行脚本，保存 report.json，并回复说每一行都核对无误。那么，总额对吗？ 单看最终回复，或者单看轨",
       "points": 0
     },
     {
@@ -562,13 +592,13 @@
       "points": 0
     },
     {
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "source": "deepmind",
-      "source_name": "Google DeepMind",
-      "kind": "official",
-      "date": "2026-12-15",
-      "summary": "",
+      "title": "《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进",
+      "url": "https://tech.meituan.com/2026/12/24/Agent-Evaluation-White-Paper-03-Knowledge-Base.html",
+      "source": "meituan",
+      "source_name": "美团技术团队",
+      "kind": "cn",
+      "date": "",
+      "summary": "知识库评测的价值不止于打分，更在于驱动持续运营。美团闪购商家 AI 助理将知识库评测嵌入日常迭代，形成运营闭环：每轮产出整改清单与双周报告，错题分节点归因到知识、检索或生成，修复后以原问复测验收，入库并生成贡献卡并配套小…",
       "points": 0
     },
     {
@@ -619,16 +649,6 @@
       "kind": "cn",
       "date": "",
       "summary": "美团正式开源 LongCat-2.5，采用MIT协议，支持商用推理部署与二次训练，无需额外授权。",
-      "points": 0
-    },
-    {
-      "title": "美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型",
-      "url": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
-      "source": "meituan",
-      "source_name": "美团技术团队",
-      "kind": "cn",
-      "date": "",
-      "summary": "美团发布 LongCat-2.5，一个面向长程智能体任务的原生多模态模型。模型总参数量为 1.6 万亿，每个 token 激活约 480 亿参数，在 LongCat-2.0 的基础上进一步强化原生视觉理解与智能体编程能力…",
       "points": 0
     }
   ]
