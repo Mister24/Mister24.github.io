@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "items": [
     {
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
@@ -9,27 +9,97 @@
       "kind": "community",
       "date": "2026-12-28",
       "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "points": 1454
+      "points": 2836
     },
     {
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://news.ycombinator.com/item?id=51079804",
+      "title": "Check if Claude's trojan ran on your device",
+      "url": "https://news.ycombinator.com/item?id=51093851",
       "source": "hn",
       "source_name": "Hacker News",
       "kind": "community",
       "date": "2026-12-28",
-      "summary": "AI in 2050: Three obsessions and a utopia",
-      "points": 135
+      "summary": "Check if Claude's trojan ran on your device",
+      "points": 526
     },
     {
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "url": "https://news.ycombinator.com/item?id=51079811",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://news.ycombinator.com/item?id=51093131",
       "source": "hn",
       "source_name": "Hacker News",
       "kind": "community",
       "date": "2026-12-28",
-      "summary": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "points": 86
+      "summary": "The Mind of a DeepSeek Engineer",
+      "points": 221
+    },
+    {
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://news.ycombinator.com/item?id=51086720",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-28",
+      "summary": "FastAPI now supports MCP (powered by FastMCP)",
+      "points": 192
+    },
+    {
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "url": "https://news.ycombinator.com/item?id=51093486",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-28",
+      "summary": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "points": 18
+    },
+    {
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-28",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on A…",
+      "points": 0
+    },
+    {
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-28",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazo…",
+      "points": 0
+    },
+    {
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-28",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many tea…",
+      "points": 0
+    },
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "google",
+      "source_name": "Google Blog",
+      "kind": "official",
+      "date": "2026-12-28",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resoluti…",
+      "points": 0
+    },
+    {
+      "title": "告别传统模式：生成式 AI 如何重构直播新生态？",
+      "url": "https://www.infoq.cn/article/c8Fiq0xJpmtZWs2UCkb1?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-28",
+      "summary": "",
+      "points": 0
     },
     {
       "title": "AI 时代技术团队独有的人类优势",
@@ -132,84 +202,64 @@
       "points": 0
     },
     {
-      "title": "3 亿 Token，搓出一个能通关的 3D 网页游戏：我们是怎么让 AI Agent 写完《归灯录 · 南阳武侯祠》的",
-      "url": "https://juejin.cn/post/7724193024435306536",
+      "title": "我们如何在 ChatGPT 中构建 Intelligent UI",
+      "url": "https://juejin.cn/post/7724226149790629923",
       "source": "juejin",
       "source_name": "掘金",
       "kind": "wechat",
       "date": "2026-12-28",
-      "summary": "3 亿 Token，12000+ 行代码，从第一到后一行全部由 AI Agent 完成：个浏览器打开就能玩、有主线有 Boss 有隐藏结局的 3D 动作解谜游，附技术栈与工程化复盘。",
+      "summary": "OpenAI 工程团队介绍 ChatGPT 新的响应系统 Intelligent UI：让模型用 Markdown、JSX 和 JavaScript 为每个回答设计专属界面，并说明团队从 Markdo",
       "points": 0
     },
     {
-      "title": "别再让 Agent 大海捞针：AnySearch 代码垂域搜索范围限定实测（三子域 + 二跳读取 + MCP 实战）",
-      "url": "https://juejin.cn/post/7724179305325707274",
+      "title": "当智能体来写代码：重建 Microsoft Photos 的经验",
+      "url": "https://juejin.cn/post/7724226930019287080",
       "source": "juejin",
       "source_name": "掘金",
       "kind": "wechat",
       "date": "2026-12-28",
-      "summary": "本文记录了一次完整实测：21 次真实 API 调用 + 一次 MCP Agent 全自动调研工作流，原始响应都留了档、可复现。我平时把大量日常检索交给 Agent 处理，这里把这次实测的过程和结论整理",
+      "summary": "Microsoft Photos 团队用 AI 智能体重写了 Windows 11 照片应用的前端。新的 Gallery 把电脑、OneDrive 和 iCloud 里的照片放在一起，2026 年 1",
       "points": 0
     },
     {
-      "title": "耗时一年，我的AI编程实战指南开源了！",
-      "url": "https://juejin.cn/post/7724174976529809448",
+      "title": "从寄存器地址到 3D 组态：工业协议智能体的分层设计与工程边界",
+      "url": "https://juejin.cn/post/7724197178705510442",
       "source": "juejin",
       "source_name": "掘金",
       "kind": "wechat",
       "date": "2026-12-28",
-      "summary": "这一年，我把用 Claude Code、Codex 和 DeepSeek Harness 做项目的经验整理成了一份 AI 编程实战指南。网站上可以查命令、找提示词，也能跟着真实项目动手练。",
+      "summary": "工业数据采集的瓶颈在协议、设备、语义与展示运维四段长尾。以 HubPort 协议智能体为样本，拆解接入引擎、调度层与智能体层的职责边界，给出点表核对、告警规则、组态绑定、知识库与 PoC 验收清单。",
       "points": 0
     },
     {
-      "title": "同一份 13 个文档做问答，4 个版本：LangChain 154 行、LlamaIndex 165 行、Qwen-Agent 180 行、组合 288 行",
-      "url": "https://juejin.cn/post/7723987073486372864",
+      "title": "AI 写给我的一封信",
+      "url": "https://juejin.cn/post/7724249675557371931",
       "source": "juejin",
       "source_name": "掘金",
       "kind": "wechat",
       "date": "2026-12-28",
-      "summary": "同一份 13 个文档做问答，4 个版本：LangChain 154 行、LlamaIndex 165 行、Qwen-Agent 180 行、组合 288 行。索引 15 块 vs 77 节点。",
+      "summary": "希望明年，你能遇到一些与你相处起来很舒服的人。工作的时候，有人认可你的经验，愿意和你分享刚发现的新东西，也愿意听你讲那些他们不太懂的硬件问题。",
       "points": 0
     },
     {
-      "title": "GPT-6.3 Astra 是不是变傻了？我发现了一个有意思的开源项目。",
-      "url": "https://juejin.cn/post/7723987073486077952",
+      "title": "Agent 变笨不是模型的锅：旧 rules 还在常驻，把约束写进文件路径",
+      "url": "https://juejin.cn/post/7724244067425697802",
       "source": "juejin",
       "source_name": "掘金",
       "kind": "wechat",
       "date": "2026-12-28",
-      "summary": "最近用 GPT-6.3 Astra，我怎么感觉它变傻了。。。 之前我在公众号分享过几个用 Astra 做的 Case。 评论区也有老弟说，自己照着做，复现不出来。 我去网上搜了下，在 Codex 的",
+      "summary": "Agent 越用越笨别怪模型：旧 rules 稀释注意力，Markdown 禁令只是建议，hook 拦截后违规 5/5 降到 1/5。约束写进文件路径，lint 兜底，附迁移清单。",
       "points": 0
     },
     {
-      "title": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
-      "url": "https://juejin.cn/post/7724151885204619279",
+      "title": "GoWind Edu：可私有化的 AI 教育平台——测、练、评、管、家校协同的完整学习闭环",
+      "url": "https://juejin.cn/post/7724193024436437032",
       "source": "juejin",
       "source_name": "掘金",
       "kind": "wechat",
       "date": "2026-12-28",
-      "summary": "作者：宋鹏，网易传媒数据库负责人 前言 迁移前，网易传媒自建的二十多套数据库集群、六百多个实例容器，分散在三套独立的技术体系中。 通过引入 OceanBase 统一承载分布式、集中式与向量检索三种数据",
+      "summary": "GoWind Edu：可私有化的 AI 教育平台——测、练、评、管、家校协同的完整学习闭环 一、定位：面向学校与机构的私有化 AI 教育平台 市面上的 AI 教育产品大致分两类：一类是面向 C 端的订",
       "points": 0
-    },
-    {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://news.ycombinator.com/item?id=51073598",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "kind": "community",
-      "date": "2026-12-27",
-      "summary": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "points": 406
-    },
-    {
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://news.ycombinator.com/item?id=51079241",
-      "source": "hn",
-      "source_name": "Hacker News",
-      "kind": "community",
-      "date": "2026-12-27",
-      "summary": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "points": 400
     },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -232,14 +282,14 @@
       "points": 0
     },
     {
-      "title": "OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告",
-      "url": "https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-27",
-      "summary": "",
-      "points": 0
+      "title": "Biology won't fall to AI the way math did",
+      "url": "https://news.ycombinator.com/item?id=51065739",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-26",
+      "summary": "Biology won't fall to AI the way math did",
+      "points": 106
     },
     {
       "title": "Pelican brass band Christmas carols",
@@ -302,16 +352,6 @@
       "points": 0
     },
     {
-      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
-      "source": "aws",
-      "source_name": "AWS ML Blog",
-      "kind": "official",
-      "date": "2026-12-23",
-      "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis fr…",
-      "points": 0
-    },
-    {
       "title": "Quoting Boris Cherny",
       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
       "source": "simon",
@@ -359,26 +399,6 @@
       "kind": "official",
       "date": "2026-12-22",
       "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "points": 0
-    },
-    {
-      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-      "source": "aws",
-      "source_name": "AWS ML Blog",
-      "kind": "official",
-      "date": "2026-12-22",
-      "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model usin…",
-      "points": 0
-    },
-    {
-      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
-      "source": "aws",
-      "source_name": "AWS ML Blog",
-      "kind": "official",
-      "date": "2026-12-22",
-      "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with …",
       "points": 0
     },
     {
@@ -559,16 +579,6 @@
       "kind": "official",
       "date": "2026-12-16",
       "summary": "If you tune performance in SGLang, TensorRT-LLM, or vLLM, you’ve probably seen a profiler trace full of kernel…",
-      "points": 0
-    },
-    {
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "google",
-      "source_name": "Google Blog",
-      "kind": "official",
-      "date": "2026-12-16",
-      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "points": 0
     },
     {

@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-29",
+  "headline": "Anthropic engineer c ｜ Check if Claude's tr ｜ The Mind of a DeepSe ｜ FastAPI now supports ｜ OWASP LLM v2.0 and N",
+  "items": [
+    {
+      "track": "模型",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "event": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51080837",
+      "source_name": "Hacker News",
+      "tags": [
+        "Claude"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "Check if Claude's trojan ran on your device",
+      "event": "Check if Claude's trojan ran on your device",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51093851",
+      "source_name": "Hacker News",
+      "tags": [
+        "Claude"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "The Mind of a DeepSeek Engineer",
+      "event": "The Mind of a DeepSeek Engineer",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51093131",
+      "source_name": "Hacker News",
+      "tags": [
+        "DeepSeek"
+      ]
+    },
+    {
+      "track": "Agent",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "event": "FastAPI now supports MCP (powered by FastMCP)",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51086720",
+      "source_name": "Hacker News",
+      "tags": [
+        "MCP"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "event": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51093486",
+      "source_name": "Hacker News",
+      "tags": []
+    }
+  ],
+  "insights": []
+}
