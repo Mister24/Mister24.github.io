@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-30",
+  "headline": "Show HN: Trapman – E ｜ From Atomic Contenti ｜ Reuse Layer: What co ｜ No human, no browser ｜ 60 of our biggest an",
+  "items": [
+    {
+      "track": "Agent",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "event": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world t",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51102137",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
+      "event": "TL;DR To eliminate severe atomic-addition contention on duplicate-heavy recommendation model batches, Meta and…",
+      "why": "该动态来自今日 AI 资讯聚合（PyTorch），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+      "source_name": "PyTorch",
+      "tags": [
+        "PyTorch"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "Reuse Layer: What compounds when AI engineers leave the room",
+      "event": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them.…",
+      "why": "该动态来自今日 AI 资讯聚合（AWS ML Blog），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "source_name": "AWS ML Blog",
+      "tags": []
+    },
+    {
+      "track": "AI Coding",
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+      "event": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post show…",
+      "why": "该动态来自今日 AI 资讯聚合（AWS ML Blog），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "source_name": "AWS ML Blog",
+      "tags": [
+        "Agent"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "60 of our biggest announcements in 2026",
+      "event": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel …",
+      "why": "该动态来自今日 AI 资讯聚合（Google Blog），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source_name": "Google Blog",
+      "tags": [
+        "Gemini"
+      ]
+    }
+  ],
+  "insights": []
+}
