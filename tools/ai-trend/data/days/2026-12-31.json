@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-31",
+  "headline": "Shrooms.md – recreat ｜ AI is taking away my ｜ Faster Muse Spark Op ｜ Amazon SageMaker Opt ｜ How Senpex built a l",
+  "items": [
+    {
+      "track": "Agent",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "event": "Shrooms.md – recreational drugs for your agent",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51120843",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "AI is taking away my vacation",
+      "event": "AI is taking away my vacation",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51125001",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "AI Coding",
+      "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
+      "event": "TL;DR TLX kernels improve time per output token (TPOT) of Muse Spark Open (MXFP4) on 8x AMD MI350X (TP8/EP8) b…",
+      "why": "该动态来自今日 AI 资讯聚合（PyTorch），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/",
+      "source_name": "PyTorch",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "event": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommenda…",
+      "why": "该动态来自今日 AI 资讯聚合（AWS ML Blog），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "source_name": "AWS ML Blog",
+      "tags": []
+    },
+    {
+      "track": "Agent",
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "event": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon B…",
+      "why": "该动态来自今日 AI 资讯聚合（AWS ML Blog），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "source_name": "AWS ML Blog",
+      "tags": [
+        "Agent",
+        "MCP"
+      ]
+    }
+  ],
+  "insights": []
+}
