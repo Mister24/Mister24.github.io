@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-01",
+  "headline": "AI isn't out of cont ｜ Open Game Master – S ｜ Claude Sift Beacon E ｜ \"Good Enough\" Local  ｜ Ask HN: Good Alterna",
+  "items": [
+    {
+      "track": "模型",
+      "title": "AI isn't out of control. Its CEOs are",
+      "event": "AI isn't out of control. Its CEOs are",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51141318",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "event": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51141341",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "AI Coding",
+      "title": "Claude Sift Beacon Evidence",
+      "event": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「AI Coding」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51134890",
+      "source_name": "Hacker News",
+      "tags": [
+        "Claude"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "event": "\"Good Enough\" Local Inference on Mac",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51132881",
+      "source_name": "Hacker News",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "event": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opu",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51139409",
+      "source_name": "Hacker News",
+      "tags": [
+        "Claude"
+      ]
+    }
+  ],
+  "insights": []
+}

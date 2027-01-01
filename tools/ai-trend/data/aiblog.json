@@ -1,25 +1,215 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
     {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://news.ycombinator.com/item?id=51120843",
+      "title": "AI isn't out of control. Its CEOs are",
+      "url": "https://news.ycombinator.com/item?id=51141318",
       "source": "hn",
       "source_name": "Hacker News",
       "kind": "community",
-      "date": "2026-12-30",
-      "summary": "Shrooms.md – recreational drugs for your agent",
-      "points": 359
+      "date": "2027-01-01",
+      "summary": "AI isn't out of control. Its CEOs are",
+      "points": 36
     },
     {
-      "title": "AI is taking away my vacation",
-      "url": "https://news.ycombinator.com/item?id=51125001",
+      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "url": "https://news.ycombinator.com/item?id=51141341",
       "source": "hn",
       "source_name": "Hacker News",
       "kind": "community",
-      "date": "2026-12-30",
-      "summary": "AI is taking away my vacation",
-      "points": 19
+      "date": "2027-01-01",
+      "summary": "Open Game Master – Self Hosted D&D Server with AI DM",
+      "points": 12
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://news.ycombinator.com/item?id=51134890",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-31",
+      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat ",
+      "points": 676
+    },
+    {
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://news.ycombinator.com/item?id=51132881",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-31",
+      "summary": "\"Good Enough\" Local Inference on Mac",
+      "points": 252
+    },
+    {
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-31",
+      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opu",
+      "points": 148
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://news.ycombinator.com/item?id=51139415",
+      "source": "hn",
+      "source_name": "Hacker News",
+      "kind": "community",
+      "date": "2026-12-31",
+      "summary": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "points": 133
+    },
+    {
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+      "source": "aws",
+      "source_name": "AWS ML Blog",
+      "kind": "official",
+      "date": "2026-12-31",
+      "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision…",
+      "points": 0
+    },
+    {
+      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-31",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-31",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-31",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+      "url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-31",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
+      "url": "https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-31",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
+      "url": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&utm_medium=article",
+      "source": "infoq",
+      "source_name": "InfoQ 中国",
+      "kind": "cn",
+      "date": "2026-12-31",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-31",
+      "summary": "",
+      "points": 0
+    },
+    {
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "url": "https://www.qbitai.com/2026/12/520260.html",
+      "source": "qbitai",
+      "source_name": "量子位",
+      "kind": "wechat",
+      "date": "2026-12-31",
+      "summary": "让前沿模型真正服务于生产",
+      "points": 0
+    },
+    {
+      "title": "一个 AI Builder 的 2026 年终总结：用了近 400 亿 Token，我做了多少个项目？",
+      "url": "https://juejin.cn/post/7725285847298932736",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-31",
+      "summary": "以前给自己做个小工具，得先算算要搭进去几个周末。今年我连乐理都没学过，就用自己做的音乐实验室给宣传片配了乐。年底翻开提交记录，我才认真数了数。",
+      "points": 0
+    },
+    {
+      "title": "删掉 Agent 的文件工具真能省 Token？我用 deepseek-flash 跑了一遍，有个任务反而贵了 34%",
+      "url": "https://juejin.cn/post/7725346378768744475",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-31",
+      "summary": "热帖实测删掉文件工具只留 bash 省 20%-38% token。我用 deepseek-flash 复刻3个任务6轮全过，平均只省17.1%，一个反涨34%——多绕一轮的输出进历史，每轮都要重读。",
+      "points": 0
+    },
+    {
+      "title": "我们给五个 AI 智能体一份 CSV，却不给 API 密钥",
+      "url": "https://juejin.cn/post/7725308639754141730",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-31",
+      "summary": "Papermill 团队用虚构客户 Kiln 与 Tidewell Freight，让五个智能体把 CSV 做成月度 PDF 报告，且事先不给 API 密钥。四个智能体自行开…",
+      "points": 0
+    },
+    {
+      "title": "智能体也是用户",
+      "url": "https://juejin.cn/post/7725337126459850787",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-31",
+      "summary": "Aycan Gulez 用 Pure Effect 库做实验：反复让 AI 智能体在真实数据库与 API 上搭预订、订单等系统，并收集「爱、喜欢、讨厌、恨」四份清单。智能体最讨…",
+      "points": 0
+    },
+    {
+      "title": "OpenJiuwen 源码分析（二）：Runner 执行器设计与 Agent 调用链路",
+      "url": "https://juejin.cn/post/7725282094471577600",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-31",
+      "summary": "深入 OpenJiuwen Runner 源码，拆解 Agent 调用链路、Session 生命周期和流式执行机制。",
+      "points": 0
+    },
+    {
+      "title": "从被裁前端到重做桌面 AI 管家：Agent 开发连载（01）｜模型之外的那层 Harness",
+      "url": "https://juejin.cn/post/7725308639753928738",
+      "source": "juejin",
+      "source_name": "掘金",
+      "kind": "wechat",
+      "date": "2026-12-31",
+      "summary": "好久没在掘金更新了。前阵子公司业务一直很忙，直到 2026 年 12 月 7 日，人事找我聊了一下，拿到了裁员通知。 干了好几年前端，突然停下来那两天，逛技术社区其实挺容易心慌的。满屏都是新模...",
+      "points": 0
     },
     {
       "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
@@ -72,66 +262,6 @@
       "points": 0
     },
     {
-      "title": "国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训",
-      "url": "https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-30",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？",
-      "url": "https://www.infoq.cn/video/ePgXP8SfREihVF6X6kB2?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-30",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战",
-      "url": "https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-30",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失",
-      "url": "https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-30",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "AI 说“做完了”，客户凭什么付钱？",
-      "url": "https://www.infoq.cn/article/12btA4CoBaoxhuJI9O3j?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-30",
-      "summary": "",
-      "points": 0
-    },
-    {
-      "title": "AI 时代，我们该如何守住人类的主体性",
-      "url": "https://www.infoq.cn/article/LJ8pa7o89F4YcSil6Yh8?utm_source=rss&utm_medium=article",
-      "source": "infoq",
-      "source_name": "InfoQ 中国",
-      "kind": "cn",
-      "date": "2026-12-30",
-      "summary": "",
-      "points": 0
-    },
-    {
       "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
       "url": "https://www.qbitai.com/2026/12/520243.html",
       "source": "qbitai",
@@ -172,86 +302,6 @@
       "points": 0
     },
     {
-      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-      "url": "https://www.qbitai.com/2026/12/520099.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-30",
-      "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-      "points": 0
-    },
-    {
-      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-      "url": "https://www.qbitai.com/2026/12/520088.html",
-      "source": "qbitai",
-      "source_name": "量子位",
-      "kind": "wechat",
-      "date": "2026-12-30",
-      "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
-      "points": 0
-    },
-    {
-      "title": "2026 年度总结：AI 给我带来压迫、迷茫、无力的一年",
-      "url": "https://juejin.cn/post/7724970283995906075",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-30",
-      "summary": "2026年职场与气温双冷。AI从代码提示跃升为能操作电脑的Agent，重创初级岗位，全面AI化。同行裸辞被裁，公司借AI压榨；技术贬值，学习停滞。年过30前路迷茫，幸无负债有存款，容错率只在一念间。",
-      "points": 0
-    },
-    {
-      "title": "一座楚墓，三卷帛书，八十年归途",
-      "url": "https://juejin.cn/post/7724967312226877466",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-30",
-      "summary": "一只竹箱、一只铁筒和一只旧鞋盒盖，怎样串起三卷帛书的归途？沿着档案与实物线索，回看从长沙出土到三卷团圆的八十年。文中五幅时间图和神话插画为 AI 示意。",
-      "points": 0
-    },
-    {
-      "title": "1.3K Star！真正的开源\"导演\"工作台，写脚本、分镜、剪辑一条龙！",
-      "url": "https://juejin.cn/post/7724975450510049343",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-30",
-      "summary": "最近 AI 视频生成彻底进入了\"大模型军备竞赛\"阶段。 Seedance、Kling、HappyWan、MiniMax H3、MAGI、Muse……各家模型轮着刷榜，谁都想定义下一代视频生成的标准。",
-      "points": 0
-    },
-    {
-      "title": "22万星开源神器Orca保姆级教程：一个窗口管9个AI干活，Claude额度省一大半",
-      "url": "https://juejin.cn/post/7724967312226730010",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-30",
-      "summary": "GitHub 22.4 万星 MIT 开源 Orca 保姆级教程：一个窗口管多家 AI 并行干活不打架，实测 11,066 次智能体、3,159 个 PR，旗舰额度省一大半，手机 5 秒远程改代码。",
-      "points": 0
-    },
-    {
-      "title": "深入浅出 Ponytail - 2: 它解决什么问题？",
-      "url": "https://juejin.cn/post/7724924160876118067",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-30",
-      "summary": "AI 写代码为什么总爱过度工程？从用户、模型、上下文三层拆解原因，讲清 Ponytail 的七级决策梯：先理解问题，再停在第一个站得住的梯级。",
-      "points": 0
-    },
-    {
-      "title": "生产力跃升之后，新需求在哪里？",
-      "url": "https://juejin.cn/post/7724939270662848522",
-      "source": "juejin",
-      "source_name": "掘金",
-      "kind": "wechat",
-      "date": "2026-12-30",
-      "summary": "2026 JueJinXLab 年度大会在深圳举行，大会开场，字节跳动开发者社区产品运营负责人宋蕴真带来开场致辞，围绕 AI 带来的生产力变革，分享了对当前 AI 产业发展阶段的观察。",
-      "points": 0
-    },
-    {
       "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
       "url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
       "source": "pytorch",
@@ -269,16 +319,6 @@
       "kind": "official",
       "date": "2026-12-29",
       "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them.…",
-      "points": 0
-    },
-    {
-      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
-      "source": "aws",
-      "source_name": "AWS ML Blog",
-      "kind": "official",
-      "date": "2026-12-29",
-      "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post show…",
       "points": 0
     },
     {
