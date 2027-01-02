@@ -1,0 +1,57 @@
+{
+  "date": "2027-01-02",
+  "headline": "AI 系统测试：新场景下的同源技术 ｜ Exact：面向 AI 原生的语言与框架 ｜ Agent 改 1 行，diff 红了  ｜ 老周的 2026 年终总结 ｜ Ask HN: What career ",
+  "items": [
+    {
+      "track": "模型",
+      "title": "AI 系统测试：新场景下的同源技术",
+      "event": "AI 系统测试：新场景下的同源技术",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
+      "tags": []
+    },
+    {
+      "track": "模型",
+      "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "event": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "why": "该动态来自今日 AI 资讯聚合（InfoQ 中国），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article",
+      "source_name": "InfoQ 中国",
+      "tags": []
+    },
+    {
+      "track": "Agent",
+      "title": "Agent 改 1 行，diff 红了 2000 行",
+      "event": "Agent 改 1 行，diff 记 2000 增 2000 删。实测换行、GBK、BOM、尾行四类 diff 膨胀。",
+      "why": "该动态来自今日 AI 资讯聚合（掘金），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://juejin.cn/post/7725573452879134755",
+      "source_name": "掘金",
+      "tags": [
+        "Agent"
+      ]
+    },
+    {
+      "track": "Agent",
+      "title": "老周的 2026 年终总结",
+      "event": "元宵节和乔老师对稿对到凌晨，七月份换了个大场地，结果还是坐不下。年底翻了下自己的分享记录，发现老周兜兜转转，又讲起了消息中间件。顺便聊聊 Agent 评测、多智能体和 FDE。",
+      "why": "该动态来自今日 AI 资讯聚合（掘金），是「Agent」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://juejin.cn/post/7725668761034833946",
+      "source_name": "掘金",
+      "tags": [
+        "智能体",
+        "Agent"
+      ]
+    },
+    {
+      "track": "模型",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "event": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779",
+      "why": "该动态来自今日 AI 资讯聚合（Hacker News），是「模型」方向的代表性进展，建议持续跟踪其后续落地与生态反应。",
+      "source": "https://news.ycombinator.com/item?id=51146328",
+      "source_name": "Hacker News",
+      "tags": []
+    }
+  ],
+  "insights": []
+}
